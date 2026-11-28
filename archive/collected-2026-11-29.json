@@ -1,0 +1,89 @@
+{
+  "briefing_date": "2026-11-29",
+  "period_start": "2026-11-27",
+  "period_end": "2026-11-29",
+  "previous_briefing_date": "2026-11-28",
+  "previous_briefing_excerpt": "# AI x 研发效能 每日简报 2026-11-28\n\n> 覆盖周期：2026-11-26 ~ 2026-11-28（上一期：2026-11-27）\n\n> **采集方式**：GitHub Actions 自动采集（Level 1 GitHub API + Level 4 HN API）｜Level 2/3 待人工或 API 密钥补充\n\n---\n\n## 头条速览\n\n1. **Codex rust-v0.174.0-alpha.9**——Release 0.174.0-alpha.9\n2. **OpenClaw v2026.10.34**——This is a gateway-only `extended-stable` release\n\n---\n\n## 一、AI 增强软件研发（AI4SE）\n\n### 1.1 Level 1：核心产品与工程更新\n\n#### 1️⃣ Codex rust-v0.174.0-alpha.9（2026-11-27）\n\nRelease 0.174.0-alpha.9\n\n来源：[rust-v0.174.0-alpha.9](https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.9) — 2026-11-27\n\n#### 2️⃣ OpenClaw v2026.10.34（2026-11-26）\n\nThis is a gateway-only `extended-stable` release, which is our current equivalent to LTS. This release is OpenClaw from the end of October 2026, plus critical security updates, reliability and perform\n\n来源：[v2026.10.34](https://github.com/openclaw/openclaw/releases/tag/v2026.10.34) — 2026-11-26\n\n---\n\n### 1.2 Level 2：关键人物战略洞察\n\n| 人物 | 动态 | 日期 |\n|---|---|---|\n| @karpathy | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @bcherny | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @sundarpichai | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @sama | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @gdb | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @DarioAmodei | 自动采集未配置（需 WebSearch / X 间接源） | — |\n\n---\n\n### 1.3 Level 3：行业研究与数据\n\n> **本日未扫描**（周报/月报降频）。\n\n---\n\n### 1.4 Level 4：补充信源（HN）\n\n- **2026-11-26**：[Show HN: Dev-Mem – Local-first SQLite knowledge graph for AI coding agents](https://github.com/HarsH-1877/Dev-Mem) （8 pts / 0 comments）\n- **2026-11-27**：[How AI coding tools are changing software engineering](https://www.cnbc.com/2026/11/20/ai-coding-tools-software-engineers.html) （4 pts / 0 comments）\n- **2026-11-27**：[AI Coding Agents Shape Software Architecture](https://arxiv.org/abs/2604.04990) （4 pts / 0 comments）\n- **2026-11-27**：[Prospero: Bloat-free, native AI coding harness with ImGui](https://github.com/skeeto/prospero) （2 pts / 0 comments）\n- **2026-11-27**：[Show HN: Machine-load – see which AI coding session is slowing your Mac](https://github.com/Stak-Technologies/machine-load) （2 pts / 0 comments）\n\n---\n\n## 附录：采集日志\n\n| 环节 | 状态 |\n|---|---|\n| GitHub Releases API | ✅ 2 条 |\n| HN Algolia API | ✅ 5 条 |\n| 生成时间 (UTC) | 2026-11-27 21:42 |\n\n*自动生成版 · 可在 Cursor 中基于本稿补充 Level 2 分析与专题*\n",
+  "level1_releases": [
+    {
+      "product": "OpenClaw",
+      "repo": "openclaw/openclaw",
+      "tag": "v2026.12.1-beta.1",
+      "name": "openclaw 2026.12.1-beta.1",
+      "published": "2026-11-28",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.1",
+      "summary": "## 2026.12.1-beta.1",
+      "body_excerpt": "## 2026.12.1-beta.1\n\n### Highlights\n\n- Updates: Git installations use prepared releases and a resident launcher, while package updates prepare without stopping the serving Gateway. (#203194, #203497) Thanks @obviyus.\n- Prompt caching: compaction reuses the warm prompt cache across routes, read-only prewarms keep idle caches warm, and automatic compaction starts at 85% of the context window. (#204111, #204219, #204210) Thanks @obviyus.\n- Templates: share an agent from its menu, preview a Template without expanding files into chat, and manage planned automations from chat cards. (#201644, #202060, #202126) Thanks @Patrick-Erichsen.\n- Session Share: pull authorized shared sessions over outbound WSS and open them in their source Control UI. (#201075, #203044) Thanks @vincentkoc.\n- Lean Gateways: share core worker code in one host and admit worker growth within a memory budget to reduce small-machine memory pressure. (#202495, #202507). Fixes #202377, #202376 Thanks @jalehman.\n- Skills: browse and search the ClawHub catalog by category, and open installed skills as full pages rather than dialogs. (#202756, #202581) Thanks @Patrick-Erichsen and @vyctorbrzezowski.\n\n### Changes\n\n- Control UI: give Sessions its own rail destination and move Code Mode, Tool Search, and Templates out of Labs. (#201208, #203096) Thanks @vyctorbrzezowski, @vincentkoc, @fuller-stack-dev, and @Patrick-Erichsen.\n- Access management: administrators can share specific projects with restricted roles and assign profile roles from chat. (#203470, #202315). Fixes #202311 Thanks @jalehman.\n- Trusted-proxy authentication: add opt-in Cloudflare Access JWT verification instead of relying only on forwarded identity headers. (#200376). Fixes #200361 Thanks @daniel-lxs.\n- Knowledge: let agents list Slack channels, choose the reading token, and learn from Slack through Knowledge. (#202410, #202411) Thanks @jalehman.\n- GBrain: connect through the plugin installer, including native installation without Bun on Apple Silicon Macs and x86-64 Linux. (#200625, #200987) Thanks @obviyus.\n- Model settings: choose harnesses for primary and fallback models, and control individual plugin tools from Settings. (#203358, #201453) Thanks @vyctorbrzezowski.\n- OpenCode: sign in to OpenCode Console and OpenCode Go through the browser. (#202949) Thanks @obviyus.\n- Codex: target a branch, commit, or custom instructions with `/codex review`. (#202114) Thanks @fuller-stack-dev.\n- Automations: back off when a provider pushes b",
+      "prerelease": true
+    },
+    {
+      "product": "Hermes Agent",
+      "repo": "NousResearch/hermes-agent",
+      "tag": "v0.23.5",
+      "name": "Hermes Agent v0.23.5",
+      "published": "2026-11-28",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5",
+      "summary": "# Hermes Agent v0.23.5",
+      "body_excerpt": "# Hermes Agent v0.23.5\n\n**Release Date:** November 27, 2026\n\n> Patch release. This tag rolls up the ~338 PRs merged since v0.23.4 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this window ship with v0.24.0.\n\n<!-- HERMES_BUILDS_TABLE -->\n\n## About this release\n\nMeasured at commit `a428f5344f77`, the window since v0.23.4 contains **1,262 non-merge commits** across **1,146 changed files** (+57,989 / −5,346), **338 merged PRs** and **92 closed issues**.\n\nAlso in the window, undocumented here on purpose: the CLI and TUI support the OSC 7577 program resume protocol, idle gateway chats compact in the background on every route, `read_file` tails with a negative offset and lists directories, `search_files` says when a content search is the whole answer, a bounded default-plugins preflight before the local gateway starts (Desktop, Docker and CLI), plugin OAuth entries that can pin their redirect URI, the Solstice provider moved to the stateless Interactions API, new plugin API surfaces (turn origin, how a session was created, cron scheduling, gateway silence helpers), the dashboard's \"your dashboard is moving\" notice, raw arrow keys working in the sessions and plugins pickers, and a long series of fixes that keep plugin work bound to the right profile when a profile is renamed, moved or removed.\n\n**Full curated release notes for this window ship with v0.24.0**, which will document everything from v0.23.0 onward — highlights, feature areas, and complete contributor credits. Nothing in this window is skipped.\n\n## Updating\n\n- Microsoft Store app: updates through the Store.\n- Desktop app installed from the installer (.exe / .dmg): no change in this release; it updates with the next bundled release.\n- CLI: `hermes update`, or re-run the installer one-liner.\n- Docker / Hermes Cloud: `nousresearch/hermes-agent:stable` (or `:latest`).\n\n**Full Changelog**: [v0.23.4...v0.23.5](https://github.com/NousResearch/hermes-agent/compare/v0.23.4...v0.23.5)",
+      "prerelease": false
+    },
+    {
+      "product": "Codex",
+      "repo": "openai/codex",
+      "tag": "rust-v0.174.0-alpha.9",
+      "name": "0.174.0-alpha.9",
+      "published": "2026-11-27",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.9",
+      "summary": "Release 0.174.0-alpha.9",
+      "body_excerpt": "Release 0.174.0-alpha.9",
+      "prerelease": true
+    }
+  ],
+  "level2_people": [
+    "@karpathy",
+    "@bcherny",
+    "@sundarpichai",
+    "@sama",
+    "@gdb",
+    "@DarioAmodei"
+  ],
+  "level2_note": "raw 无人物搜索；无依据时 Level 2 标无新增，勿编造",
+  "level3_note": "本日未扫描行业报告（周报降频）",
+  "level4_hn": [
+    {
+      "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
+      "url": "https://github.com/skeeto/prospero",
+      "points": 86,
+      "comments": 36,
+      "created": "2026-11-27"
+    },
+    {
+      "title": "Show HN: Dev-Mem – Local-first SQLite knowledge graph for AI coding agents",
+      "url": "https://github.com/HarsH-1877/Dev-Mem",
+      "points": 8,
+      "comments": 0,
+      "created": "2026-11-26"
+    },
+    {
+      "title": "How AI coding tools are changing software engineering",
+      "url": "https://www.cnbc.com/2026/11/20/ai-coding-tools-software-engineers.html",
+      "points": 4,
+      "comments": 0,
+      "created": "2026-11-27"
+    },
+    {
+      "title": "AI Coding Agents Shape Software Architecture",
+      "url": "https://arxiv.org/abs/2604.04990",
+      "points": 4,
+      "comments": 0,
+      "created": "2026-11-27"
+    },
+    {
+      "title": "Cowork – Self-hosted task queue and orchestration server for AI coding agents",
+      "url": "https://github.com/slashman413/cowork",
+      "points": 2,
+      "comments": 0,
+      "created": "2026-11-28"
+    }
+  ]
+}
