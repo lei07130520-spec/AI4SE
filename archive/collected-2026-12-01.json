@@ -1,0 +1,111 @@
+{
+  "briefing_date": "2026-12-01",
+  "period_start": "2026-11-29",
+  "period_end": "2026-12-01",
+  "previous_briefing_date": "2026-11-30",
+  "previous_briefing_excerpt": "# AI x 研发效能 每日简报 2026-11-30\n\n> 覆盖周期：2026-11-28 ~ 2026-11-30（上一期：2026-11-29）\n\n> **采集方式**：GitHub Actions 自动采集（Level 1 GitHub API + Level 4 HN API）｜Level 2/3 待人工或 API 密钥补充\n\n---\n\n## 头条速览\n\n1. **OpenClaw v2026.11.12**——## 2026.11.12\n2. **Hermes Agent v0.23.5**——# Hermes Agent v0.23.5\n\n---\n\n## 一、AI 增强软件研发（AI4SE）\n\n### 1.1 Level 1：核心产品与工程更新\n\n#### 1️⃣ OpenClaw v2026.11.12（2026-11-29）\n\n## 2026.11.12\n\n来源：[v2026.11.12](https://github.com/openclaw/openclaw/releases/tag/v2026.11.12) — 2026-11-29\n\n#### 2️⃣ Hermes Agent v0.23.5（2026-11-28）\n\n# Hermes Agent v0.23.5\n\n来源：[v0.23.5](https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5) — 2026-11-28\n\n---\n\n### 1.2 Level 2：关键人物战略洞察\n\n| 人物 | 动态 | 日期 |\n|---|---|---|\n| @karpathy | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @bcherny | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @sundarpichai | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @sama | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @gdb | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @DarioAmodei | 自动采集未配置（需 WebSearch / X 间接源） | — |\n\n---\n\n### 1.3 Level 3：行业研究与数据\n\n> **本日未扫描**（周报/月报降频）。\n\n---\n\n### 1.4 Level 4：补充信源（HN）\n\n- **2026-11-27**：[Prospero: Bloat-free, native AI coding harness with ImGui](https://github.com/skeeto/prospero) （88 pts / 38 comments）\n- **2026-11-27**：[How AI coding tools are changing software engineering](https://www.cnbc.com/2026/11/20/ai-coding-tools-software-engineers.html) （4 pts / 0 comments）\n- **2026-11-27**：[AI Coding Agents Shape Software Architecture](https://arxiv.org/abs/2604.04990) （4 pts / 0 comments）\n- **2026-11-28**：[Show HN: Preflight CLI – a localscanner for AI coding agent skills](https://deepwissen.com/articles/why-i-built-preflight/) （3 pts / 0 comments）\n- **2026-11-28**：[Cowork – Self-hosted task queue and orchestration server for AI coding agents](https://github.com/slashman413/cowork) （2 pts / 0 comments）\n\n---\n\n## 附录：采集日志\n\n| 环节 | 状态 |\n|---|---|\n| GitHub Releases API | ✅ 2 条 |\n| HN Algolia API | ✅ 5 条 |\n| 生成时间 (UTC) | 2026-11-29 21:00 |\n\n*自动生成版 · 可在 Cursor 中基于本稿补充 Level 2 分析与专题*\n",
+  "level1_releases": [
+    {
+      "product": "OpenClaw",
+      "repo": "openclaw/openclaw",
+      "tag": "v2026.11.13",
+      "name": "openclaw 2026.11.13",
+      "published": "2026-12-01",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.13",
+      "summary": "## 2026.11.13",
+      "body_excerpt": "## 2026.11.13\n\n### Highlights\n\n- **Webhook delivery during recovery:** When crash-loop safe mode temporarily holds webhook channels, the Gateway asks providers to retry instead of returning a permanent not-found response. (#208356) Related #208355 Thanks @brandon-julio-t and @obviyus.\n- **Claude chat forks:** Forked Claude chats keep the selected user message and latest summary, stay on their own account through compaction, and recover cleanly across Gateway restarts. (#208100, #208192, #208048, #208415, #208535, #208548) Thanks @daniel-lxs.\n- **Automation continuity:** Editing a scheduled job no longer cuts off an admitted turn, and recurring runs can start even while earlier work is still finishing. (#207947, #207148) Thanks @obviyus and @VACInc.\n- **Reply recovery:** The Gateway preserves initial replies and saved subagent results when restarts interrupt delivery, continues queued follow-ups after publication, and finishes replies after progress updates. (#206150, #205587, #203132, #208462, #208556, #208367) Related #205582 Authored by @steipete. Thanks @RomneyDa, @daniel-lxs, and @VACInc.\n- **Model access in worktrees:** Managed worktrees and other workspaces retain model access for the same verified account, so eligible follow-up turns can run there. (#207277) Thanks @obviyus.\n- **Windows update and shutdown:** Git updates keep the Windows command on the current release, and a forced Gateway shutdown stays stopped without losing the stop receipt. (#203247, #208357, #208345) Authored by @steipete. Thanks @obviyus and @daniel-lxs.\n- **Backup and rollback:** Updates keep recovery sets when a capture is unreadable, back up deeply nested databases, and explain what happened when a rollback occurs. (#205039, #207756, #204054) Thanks @SunnyShu0925, @daniel-lxs, and @obviyus.\n\n### Changes\n\n- **Google image generation:** Select Nano Banana 2.1 explicitly for up to 14 reference images and panoramic aspect ratios; the existing default is unchanged. (#200468) Thanks @markmcd and @obviyus.\n- **Z.AI Coding Plan:** GLM-5.4 is selectable with its own thinking settings; the stable GLM-5.3 default is unchanged. (#204522) Authored by @steipete.\n- **Scripted setup:** `openclaw setup --baseline` leaves starter files and Git initialization to the first persistent conversation; scripts that need templates immediately should supply their own files, which OpenClaw preserves. (#206517, #206477) Thanks @obviyus.\n- **New Session:** The project picker distinguishes checkouts with",
+      "prerelease": false
+    },
+    {
+      "product": "Gemini CLI",
+      "repo": "google-gemini/gemini-cli",
+      "tag": "v0.73.0-nightly.20261201.g60f8082b1",
+      "name": "Release v0.73.0-nightly.20261201.g60f8082b1",
+      "published": "2026-12-01",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261201.g60f8082b1",
+      "summary": "**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261130.g60f8082b1...v0.73.0-nightly.20261201.g60f8082b1",
+      "body_excerpt": "**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261130.g60f8082b1...v0.73.0-nightly.20261201.g60f8082b1",
+      "prerelease": true
+    },
+    {
+      "product": "Codex",
+      "repo": "openai/codex",
+      "tag": "rust-v0.174.0-alpha.11",
+      "name": "0.174.0-alpha.11",
+      "published": "2026-12-01",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.11",
+      "summary": "Release 0.174.0-alpha.11",
+      "body_excerpt": "Release 0.174.0-alpha.11",
+      "prerelease": true
+    },
+    {
+      "product": "Hermes Agent",
+      "repo": "NousResearch/hermes-agent",
+      "tag": "canary.20261130T232922Z-v0.23.5",
+      "name": "Hermes Agent canary canary.20261130T232922Z-v0.23.5",
+      "published": "2026-12-01",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261130T232922Z-v0.23.5",
+      "summary": "# Hermes Agent v0.23.5+canary.20261130T232922Z (canary.20261130T232922Z-v0.23.5)",
+      "body_excerpt": "# Hermes Agent v0.23.5+canary.20261130T232922Z (canary.20261130T232922Z-v0.23.5)\n\n**Release Date:** November 30, 2026\n\n<!-- HERMES_BUILDS_TABLE -->\n## Downloads\n\n### Hermes Desktop\n\n| OS | Architecture | Download |\n|---|---|---|\n| macOS | Apple Silicon (M-series) | [DMG](https://hermes-assets.nousresearch.com/releases/tag/canary.20261130T232922Z-v0.23.5/HermesBundled-0.23.5%2Bcanary.20261130T232922Z-mac-arm64.dmg) |\n| Windows | x86 (64-bit) | [MSIXBUNDLE (manual install and updates)](https://hermes-assets.nousresearch.com/releases/tag/canary.20261130T232922Z-v0.23.5/HermesBundled-0.23.5%2Bcanary.20261130T232922Z-win-x64.msixbundle) |\n| Windows | ARM (arm64 / aarch64) | [MSIXBUNDLE (manual install and updates)](https://hermes-assets.nousresearch.com/releases/tag/canary.20261130T232922Z-v0.23.5/HermesBundled-0.23.5%2Bcanary.20261130T232922Z-win-arm64.msixbundle) |\n\n### Native install/chat smoke\n\nDownload availability is independent of smoke status. Each result covers all native legs in that format group. Diagnostic Linux AppImage install/chat smokes run independently of the required table below; unsigned Store envelopes are not install-smoked. No-upload dry tags have no download handoff and are not smoke-qualified.\n\n| Packages | Smoke status |\n|---|---|\n| macOS DMG + ZIP (arm64) | Passed |\n| Windows MSIX (arm64) | Passed |\n| Windows MSIX (x64) | Passed |\n<!-- /HERMES_BUILDS_TABLE -->\n\n## ✨ Features\n\n- Matrix): opt-in catch-up of messages sent while the gateway was down ([`fad4a256`](https://github.com/NousResearch/hermes-agent/commit/fad4a2560689a49b4f88d50f2821532b7db5da0e)) — @100yenadmin\n- Plugin-catalog): add straitly provider plugin ([`950c66a5`](https://github.com/NousResearch/hermes-agent/commit/950c66a52ecb0cc45fad3f3f53927ee3c9b2a65a)) — @HashimSyedUBC\n- Plugin-catalog): add LinkBunny Exchange ([`4e56f0a7`](https://github.com/NousResearch/hermes-agent/commit/4e56f0a77618e9ed5ac859b19a43a0c32b8b51f5)) — @hboon\n- Plugin-catalog: add attnn ([`4e96aa64`](https://github.com/NousResearch/hermes-agent/commit/4e96aa6407f556814bab9e745394beff7108b482)) — @AQEELERRHH\n- Catalog: add prompt-stash 0.1.0 (community) ([`c6a2ce94`](https://github.com/NousResearch/hermes-agent/commit/c6a2ce94c60de0a37607e69a7338dab7aa1fd123)) — @Murali-lns\n- Plugin-catalog: add renderspace v1.0.0 ([`48a59101`](https://github.com/NousResearch/hermes-agent/commit/48a59101166401ffaebc011539fd4c2747b4ac86)) — @guju9898\n- Plugin-catalog: add vertal-run ([`7fe07a6f`](https://github.com/No",
+      "prerelease": true
+    },
+    {
+      "product": "Claude Code",
+      "repo": "anthropics/claude-code",
+      "tag": "v2.1.333",
+      "name": "v2.1.333",
+      "published": "2026-11-30",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "summary": "## What's changed",
+      "body_excerpt": "## What's changed\n\n- Added REVIEW.md support to `/code-review`: local reviews now follow the root REVIEW.md on your repository's default branch\n- Added the ability for Claude to stop one running agent of a workflow while the others continue\n- Gateway: Added `error.details.error_code: spend_limit_reached` to the 429 for a user's reached spend limit\n- Added `CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1` to stop a slow PowerShell parser before its retry starts, so the two don't run together\n- Added a notice when a held message from another session expires unanswered\n- Self-hosted runner: Added a one-time notice to a subagent resumed by a new Claude Code process, on any runner, that earlier unpushed file changes may be gone\n- Added a `Runs` list to `claude plugin validate` for the commands and servers that a plugin's or marketplace's own files name\n- Added a Built-in tab to `/plugin` that lists built-in plugins by group with plain names, and shows the ones your organization's settings lock on or off\n- Added the ability for any mod to send its own records to your OpenTelemetry collector, as `claude_code.plugin_event`\n- Added the names a mod registers to `claude plugin validate --json`, with a mark on calls that may register other names\n- Added `consent` to `$.prompt.submit` and `next.origin.isByPerson` for mods: a prompt sent in answer to your press, typed command or answer counts as a turn you started\n- Added `wait: false` to `$.prompt.submit` for mods: the prompt enters the running turn at its next step instead of waiting for the turn to end\n- Added `CommandRow` so mods can draw a command's slash menu label\n- Added `session.end` for mods when Claude Code restarts itself (as on /tui) and, with the new reason `unload`, when the mod's plugin is turned off or uninstalled\n- Added `lasts: \"transcript\"` to `$.state.set`, so a mod's value comes back on resume and fork, follows a rewind and survives compaction\n- Added drawing for the rows a mod names: the terminal raises `ui.render` at the row's name and shows one dim line of its text where no mod draws it\n- Added `name` and `data` to the rows a mod appends with `$.session.append`, read back with `$.session.messages({ name })`; a named row may have no content\n- Added `$.ui.render` so a mod can draw a component that other mods wrap, restyle or replace\n- Added `terminal` and `sandbox` options to `$.process` for mods\n- Added `$.http.stream` for mods to read a response body as it arrives, `{ base64 }` request bodies on",
+      "prerelease": false
+    }
+  ],
+  "level2_people": [
+    "@karpathy",
+    "@bcherny",
+    "@sundarpichai",
+    "@sama",
+    "@gdb",
+    "@DarioAmodei"
+  ],
+  "level2_note": "raw 无人物搜索；无依据时 Level 2 标无新增，勿编造",
+  "level3_note": "本日未扫描行业报告（周报降频）",
+  "level4_hn": [
+    {
+      "title": "Show HN: Preflight CLI – a localscanner for AI coding agent skills",
+      "url": "https://deepwissen.com/articles/why-i-built-preflight/",
+      "points": 3,
+      "comments": 0,
+      "created": "2026-11-28"
+    },
+    {
+      "title": "Cowork – Self-hosted task queue and orchestration server for AI coding agents",
+      "url": "https://github.com/slashman413/cowork",
+      "points": 2,
+      "comments": 0,
+      "created": "2026-11-28"
+    },
+    {
+      "title": "A year of building a game with AI coding agents",
+      "url": "https://rjcorwin.github.io/blog/a-year-of-coding-with-ai.html",
+      "points": 1,
+      "comments": 0,
+      "created": "2026-11-30"
+    },
+    {
+      "title": "DPOLens – MCP server that gives AI coding assistants the privacy law",
+      "url": "https://github.com/alkhatibdev/dpolens",
+      "points": 1,
+      "comments": 0,
+      "created": "2026-11-29"
+    },
+    {
+      "title": "Show HN: Shine fixed-point MP3 encoder feat. LLM-extracted psychoacoustic model",
+      "url": "https://toots.github.io/shine/",
+      "points": 4,
+      "comments": 0,
+      "created": "2026-11-30"
+    }
+  ]
+}
