@@ -1,0 +1,111 @@
+{
+  "briefing_date": "2026-12-03",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-03",
+  "previous_briefing_date": "2026-12-02",
+  "previous_briefing_excerpt": "# AI x 研发效能 每日简报 2026-12-02\n\n> 覆盖周期：2026-11-30 ~ 2026-12-02（上一期：2026-12-01）\n\n> **采集方式**：GitHub Actions 自动采集（Level 1 GitHub API + Level 4 HN API）｜Level 2/3 待人工或 API 密钥补充\n\n---\n\n## 头条速览\n\n1. **OpenClaw v2026.12.1**——<!-- openclaw-release-publication:docs-v1 -->\n2. **Gemini CLI v0.72.0**——## What's Changed\n3. **Hermes Agent v0.23.6**——# Hermes Agent v0.23.6\n\n---\n\n## 一、AI 增强软件研发（AI4SE）\n\n### 1.1 Level 1：核心产品与工程更新\n\n#### 1️⃣ OpenClaw v2026.12.1（2026-12-02）\n\n<!-- openclaw-release-publication:docs-v1 -->\n\n来源：[v2026.12.1](https://github.com/openclaw/openclaw/releases/tag/v2026.12.1) — 2026-12-02\n\n#### 2️⃣ Gemini CLI v0.72.0（2026-12-02）\n\n## What's Changed\n\n来源：[v0.72.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0) — 2026-12-02\n\n#### 3️⃣ Hermes Agent v0.23.6（2026-12-02）\n\n# Hermes Agent v0.23.6\n\n来源：[v0.23.6](https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6) — 2026-12-02\n\n#### 4️⃣ Codex rust-v0.173.0（2026-12-02）\n\n## New Features\n\n来源：[rust-v0.173.0](https://github.com/openai/codex/releases/tag/rust-v0.173.0) — 2026-12-02\n\n#### 5️⃣ Claude Code v2.1.334（2026-12-01）\n\n## What's changed\n\n来源：[v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334) — 2026-12-01\n\n---\n\n### 1.2 Level 2：关键人物战略洞察\n\n| 人物 | 动态 | 日期 |\n|---|---|---|\n| @karpathy | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @bcherny | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @sundarpichai | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @sama | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @gdb | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @DarioAmodei | 自动采集未配置（需 WebSearch / X 间接源） | — |\n\n---\n\n### 1.3 Level 3：行业研究与数据\n\n> **本日未扫描**（周报/月报降频）。\n\n---\n\n### 1.4 Level 4：补充信源（HN）\n\n- **2026-12-01**：[Show HN: Dial AI Coding Agent](https://dial.rootatlas.dev/) （4 pts / 0 comments）\n- **2026-12-02**：[HarnessBoard: A living tracker of AI coding agent and model prices](https://harnessboard.dev/) （3 pts / 0 comments）\n- **2026-12-01**：[How to run a fleet of AI coding agents unattended: roles, protocol, gates, and t](https://verygood.ventures/blog/building-with-an-agent-fleet/) （1 pts / 0 comments）\n- **2026-11-30**：[A year of building a game with AI coding agents](https://rjcorwin.github.io/blog/a-year-of-coding-with-ai.html) （1 pts / 0 comments）\n- **2026-11-29**：[DPOLens – MCP server that gives AI coding assistants the privacy law](https://github.com/alkhatibdev/dpolens) （1 pts / 0 comments）\n\n---\n\n## 附录：采集日志\n\n| 环节 | 状态 |\n|---|---|\n| GitHub Releases API | ✅ 5 条 |\n| HN Algolia API | ✅ 5 条 |\n| 生成时间 (UTC) | 2026-12-02 11:25 |\n\n*自动生成版 · 可在 Cursor 中基于本稿补充 Level 2 分析与专题*\n",
+  "level1_releases": [
+    {
+      "product": "Claude Code",
+      "repo": "anthropics/claude-code",
+      "tag": "v2.1.335",
+      "name": "v2.1.335",
+      "published": "2026-12-03",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "summary": "## What's changed",
+      "body_excerpt": "## What's changed\n\n- Added `claude mcp add --web` to add a remote MCP server as a claude.ai connector from your terminal, on paid plans\n- Added Tab completion for `/model`, `/effort`, `/mcp`, `/advisor`, `/tui` and `/color` arguments; in these and the `/plugin` and `/config` menus, Enter runs what you typed unless you arrow to a row\n- Added click to view: in fullscreen outside VS Code, in a git repository and a window 110 columns or wider, click a file path in a reply or tool row to see the file beside the chat, at the line named\n- Added support for cloud sessions loading the plugins and mods in a repository's `.claude/skills`; a hook that reaches out of its plugin's folder with `../` fails there and can block shell commands\n- Added a way to finish signing in to your organization's gateway through its identity provider from `/login`, over SSH or on Linux with no display\n- Linux: Added `/desktop` and `claude --desktop` on Linux desktops\n- Added `/claude-api harness-audit` to find agent harness code written for older models (loop limits, sub-agents, context management, injected reminders, session-start code) and propose fixes as a diff\n- Added support for mods calling `on()` inside their `session.start` hook, so hooks can be registered based on a fetch or MCP call\n- Added `source` and `via` to the `session.stop` mod event, saying who sent the Stop and how it arrived\n- Added `requiredByOrganization` to `claude plugin list --json` for plugins your organization requires\n- Added an `Interrupt` hook event that fires when a turn is interrupted and says whether a person, another session or the system stopped it\n- Added `/access` to view the verification programs your claude.ai account is in, such as the Cyber Verification Program\n- Windows: Added the `disableWindowsBashCommandSplit` managed setting: on Pro and Max, `true` keeps Bash commands in one argument for tools matching command lines; long ones may fail (v2.1.319 or later)\n- Fixed the model button in the Claude mobile apps keeping the old model after `/model` in a cloud session\n- Fixed self-hosted runners reporting a session as failed after the service had archived it or taken it from them; post-session hooks now usually get `completed` or `interrupted` there\n- Fixed `/schedule` not listing your organization's self-hosted environments, and creating a cloud environment where one of those could be used\n- Fixed charts misreading some cells: `(7` drawn as a negative number, `$1.2bn` without its multiple, `1e-400`",
+      "prerelease": false
+    },
+    {
+      "product": "OpenClaw",
+      "repo": "openclaw/openclaw",
+      "tag": "v2026.12.1",
+      "name": "openclaw 2026.12.1",
+      "published": "2026-12-02",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1",
+      "summary": "<!-- openclaw-release-publication:docs-v1 -->",
+      "body_excerpt": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.1\n\n3,466 commits · 3,184 pull requests · 180 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain the same content, presented in two formats:\n\n- [Release notes](https://docs.openclaw.ai/releases/2026.12.1) — formatted for people.\n- [Changelog](https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.1.md) — plain Markdown for AI agents and tools.\n\n### Thanks\n\n[@1052326311](https://github.com/1052326311) [@555aaditya](https://github.com/555aaditya) [@aatreya](https://github.com/aatreya) [@ai-zen-future](https://github.com/ai-zen-future) [@alfredjbclaw](https://github.com/alfredjbclaw) [@Alix-007](https://github.com/Alix-007) [@alkor2000](https://github.com/alkor2000) [@amittell](https://github.com/amittell) [@anmol0b](https://github.com/anmol0b) [@Anurag-5ingh](https://github.com/Anurag-5ingh) [@arcabotai](https://github.com/arcabotai) [@ArcueidMP](https://github.com/ArcueidMP) [@arifrhm](https://github.com/arifrhm) [@Avi974](https://github.com/Avi974) [@ayaangazali](https://github.com/ayaangazali) [@AyhamJo7](https://github.com/AyhamJo7) [@Ayushdevo](https://github.com/Ayushdevo) [@Baumus](https://github.com/Baumus) [@bdjben](https://github.com/bdjben) [@beru-ant-king](https://github.com/beru-ant-king) [@bkudiess](https://github.com/bkudiess) [@Blooshoo](https://github.com/Blooshoo) [@brandon-julio-t](https://github.com/brandon-julio-t) [@brettdaman](https://github.com/brettdaman) [@brianmcguire](https://github.com/brianmcguire) [@ceckert](https://github.com/ceckert) [@chaeyn](https://github.com/chaeyn) [@chelsealong](https://github.com/chelsealong) [@chessing234](https://github.com/chessing234) [@Chr0mium24](https://github.com/Chr0mium24) [@clawSean](https://github.com/clawSean) [@coletebou](https://github.com/coletebou) [@Companion](https://github.com/Companion) [@Copilot](https://github.com/Copilot) [@DanCanadian](https://github.com/DanCanadian) [@daniel-lxs](https://github.com/daniel-lxs) [@dankarization](https://github.com/dankarization) [@DasX](https://github.com/DasX) [@davelutztx](https://github.com/davelutztx) [@deepujain](https://github.com/deepujain) [@DonnieFi](https://github.com/DonnieFi) [@drobison00](https://github.com/drobison00) [@e-jung](https://github.com/e-jung) [@ederign](https://github.com/ederign) [@ElanHasson](https://github.com/ElanHasson) [@ElNeMeR70](https://github.com/ElNeMeR70) [@EnesKartal](https://githu",
+      "prerelease": false
+    },
+    {
+      "product": "Gemini CLI",
+      "repo": "google-gemini/gemini-cli",
+      "tag": "v0.72.0",
+      "name": "Release v0.72.0",
+      "published": "2026-12-02",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0",
+      "summary": "## What's Changed",
+      "body_excerpt": "## What's Changed\n* Changelog for v0.70.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30380\n* fix(core): handle nested .gitignore negations under dir/** patterns by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30370\n* fix(cli): expand Windows home-relative paths using tilde and backslash by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30376\n* fix(cli): resume most recently active session instead of most recently started by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30389\n* fix(a2a-server): enforce bearer token authentication and request input validation by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30420\n* fix(patch): cherry-pick 14459de to release/v0.72.0-preview.0-pr-30390 to patch version v0.72.0-preview.0 and create version 0.72.0-preview.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30565\n\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.1...v0.72.0",
+      "prerelease": false
+    },
+    {
+      "product": "Hermes Agent",
+      "repo": "NousResearch/hermes-agent",
+      "tag": "v0.23.6",
+      "name": "Hermes Agent v0.23.6",
+      "published": "2026-12-02",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6",
+      "summary": "# Hermes Agent v0.23.6",
+      "body_excerpt": "# Hermes Agent v0.23.6\n\n**Release Date:** December 1, 2026\n\n> Patch release. This tag rolls up the ~586 PRs merged since v0.23.5 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this window ship with v0.24.0.\n\n<!-- HERMES_BUILDS_TABLE -->\n\n**What this patch changes for some setups:**\n\n- Feishu / Lark, QQ Bot, DingTalk and Weixin now run as plugins instead of in core. Existing homes that use them get the plugin installed automatically; Feishu is installed by default and stays idle until configured.\n- The ByteRover and RetainDB memory providers are removed.\n\n## About this release\n\nMeasured at commit `a6d60eda2aa6`, the window since v0.23.5 contains **2,533 non-merge commits** across **4,998 changed files** (+165,466 / −103,936), **586 merged PRs** and **974 closed issues**.\n\nAlso in the window, undocumented here on purpose: a cron Inbox for scheduled-job results in Desktop and Web that you can continue in place, `/loop --forever` and `--later`, `/mute` as a per-chat toggle, status bars and `/usage` showing whether the prompt cache is live or cold (with time left), home-channel warnings before a Nous Portal sign-in expires, opt-in Matrix catch-up of messages sent while the gateway was down, agent-CLI providers pooling several logins per profile, cost multipliers in window-plan model pickers, the WhatsApp Web build pinned in config.yaml, a slash-command consolidation (`/verbose` as the one detail command; several commands folded into their parents), an opt-in typed-graph mode for the llm-wiki skill, faster plugin and package-manager passes, and a large batch of new plugin-catalog entries.\n\n**Full curated release notes for this window ship with v0.24.0**, which will document everything from v0.23.0 onward — highlights, feature areas, and complete contributor credits. Nothing in this window is skipped.\n\n## Updating\n\n- Microsoft Store app: updates through the Store.\n- Desktop app installed from the installer (.exe / .dmg): no change in this release; it updates with the next bundled release.\n- CLI: `hermes update`, or re-run the installer one-liner.\n- Docker / Hermes Cloud: `nousresearch/hermes-agent:stable` (or `:latest`).\n\n**Full Changelog**: [v0.23.5...v0.23.6](https://github.com/NousResearch/hermes-agent/compare/v0.23.5...v0.23.6)",
+      "prerelease": false
+    },
+    {
+      "product": "Codex",
+      "repo": "openai/codex",
+      "tag": "rust-v0.173.0",
+      "name": "0.173.0",
+      "published": "2026-12-02",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+      "summary": "## New Features",
+      "body_excerpt": "## New Features\n\n- Custom status lines can align items left, center, or right, or spread them across the terminal width. (#62569, #62637)\n- Terminal Markdown now renders multiline labels on Mermaid flowchart arrows, labeled underbraces in display equations, and `\\widetilde` over a single character. (#62550, #62554, #62577)\n- Codex shares MCP connections by default and supports older local servers that require `initialize` as their first request. (#62552)\n- Supported synchronous command and MCP tool hooks can set `onFailure` to `block`. A failed `PreToolUse` check then prevents the tool from running. (#62831)\n- Administrators can block both scheduled and manual daemon updates by setting `features.daemon_updates = false` in managed `requirements.toml` or local MDM policy. (#62690)\n- Codex automatically discovers OAuth endpoints published by a config server when `config_server.oauth` is omitted. (#62824)\n\n## Bug Fixes\n\n- Open sidebar previews refresh when files change on disk, even when an editor replaces the file on save. (#62583)\n- Pasting an image path creates a private copy, so the attachment survives moving or deleting the original before sending. (#62687)\n- The Agents overview refreshes Cloud thread names, status, and unread indicators when another client makes changes. (#62858)\n- The task mention picker now fuzzy-matches the titles you see and keeps recent threads in the results. (#62691)\n- Running threads pick up updated approval requirements and Guardian policies when you reload configuration, sign in, or sign out. (#62585, #62614)\n- Codex can report why the server rejected a WebSocket request, including when it was too large, even if the upload stalls or fails. (#62749, #62771)\n\n## Documentation\n\n- The TUI style guide shows how to pair a keyboard shortcut with its action and style hints such as `esc close`. (#62560)\n\n## Chores\n\n- Smaller npm packages reduce the download size when installing or updating Codex. (#62643)\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.172.0...rust-v0.173.0\n\n- #62525 Reuse the parsed bundled model catalog @jif-oai\n- #62532 Avoid cloning the `PostToolUse` hook payload @jif-oai\n- #62534 Add built-in namespace guidance and budget tool description prefixes @tz-openai\n- #62537 Respect app-server turn admission for agent mailbox wakes @jif-oai\n- #62540 Borrow user input in extension turn contexts @jif-oai\n- #62547 Prevent remote app-server shutdown from hanging on a full queue @jif-oai\n- #62550 ",
+      "prerelease": false
+    }
+  ],
+  "level2_people": [
+    "@karpathy",
+    "@bcherny",
+    "@sundarpichai",
+    "@sama",
+    "@gdb",
+    "@DarioAmodei"
+  ],
+  "level2_note": "raw 无人物搜索；无依据时 Level 2 标无新增，勿编造",
+  "level3_note": "本日未扫描行业报告（周报降频）",
+  "level4_hn": [
+    {
+      "title": "Show HN: Dial AI Coding Agent",
+      "url": "https://dial.rootatlas.dev/",
+      "points": 4,
+      "comments": 0,
+      "created": "2026-12-01"
+    },
+    {
+      "title": "Apple's FileMaker Pro Gaining Support for AI Coding Agents",
+      "url": "https://www.macrumors.com/2026/12/02/filemaker-pro-ai-coding-agents/",
+      "points": 3,
+      "comments": 0,
+      "created": "2026-12-02"
+    },
+    {
+      "title": "HarnessBoard: A living tracker of AI coding agent and model prices",
+      "url": "https://harnessboard.dev/",
+      "points": 3,
+      "comments": 0,
+      "created": "2026-12-02"
+    },
+    {
+      "title": "Do inconsistent docs hurt AI coding agents? – Microsoft for Developers",
+      "url": "https://developer.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/",
+      "points": 2,
+      "comments": 0,
+      "created": "2026-12-02"
+    },
+    {
+      "title": "One Tech Lead, Many Workers: My AI Coding Workflow",
+      "url": "https://fengjiachun.github.io/posts/tech-lead-ai-workflow/",
+      "points": 1,
+      "comments": 0,
+      "created": "2026-12-03"
+    }
+  ]
+}
