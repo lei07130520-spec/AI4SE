@@ -1,0 +1,111 @@
+{
+  "briefing_date": "2026-12-06",
+  "period_start": "2026-12-04",
+  "period_end": "2026-12-06",
+  "previous_briefing_date": "2026-12-05",
+  "previous_briefing_excerpt": "# AI x 研发效能 每日简报 2026-12-05\n\n> 覆盖周期：2026-12-03 ~ 2026-12-05（上一期：2026-12-03）\n\n> **采集方式**：GitHub Actions 自动采集（Level 1 GitHub API + Level 4 HN API）｜Level 2/3 待人工或 API 密钥补充\n\n---\n\n## 头条速览\n\n1. **Claude Code v2.1.337**——## What's changed\n2. **Gemini CLI v0.73.0-nightly.20261204.gd2d10b90a**——**Full Changelog**: https://github.com/google-ge\n3. **Codex rust-v0.174.0**——## New Features\n\n---\n\n## 一、AI 增强软件研发（AI4SE）\n\n### 1.1 Level 1：核心产品与工程更新\n\n#### 1️⃣ Claude Code v2.1.337（2026-12-04）\n\n## What's changed\n\n来源：[v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) — 2026-12-04\n\n#### 2️⃣ Gemini CLI v0.73.0-nightly.20261204.gd2d10b90a（2026-12-04）\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261203.gd2d10b90a...v0.73.0-nightly.20261204.gd2d10b90a\n\n来源：[v0.73.0-nightly.20261204.gd2d10b90a](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261204.gd2d10b90a) — 2026-12-04\n\n#### 3️⃣ Codex rust-v0.174.0（2026-12-04）\n\n## New Features\n\n来源：[rust-v0.174.0](https://github.com/openai/codex/releases/tag/rust-v0.174.0) — 2026-12-04\n\n#### 4️⃣ Hermes Agent canary.20261204T064749Z-v0.23.6（2026-12-04）\n\n# Hermes Agent v0.23.6+canary.20261204T064749Z (canary.20261204T064749Z-v0.23.6)\n\n来源：[canary.20261204T064749Z-v0.23.6](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261204T064749Z-v0.23.6) — 2026-12-04\n\n#### 5️⃣ OpenClaw v2026.12.2（2026-12-03）\n\n<!-- openclaw-release-publication:docs-v1 -->\n\n来源：[v2026.12.2](https://github.com/openclaw/openclaw/releases/tag/v2026.12.2) — 2026-12-03\n\n---\n\n### 1.2 Level 2：关键人物战略洞察\n\n| 人物 | 动态 | 日期 |\n|---|---|---|\n| @karpathy | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @bcherny | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @sundarpichai | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @sama | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @gdb | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @DarioAmodei | 自动采集未配置（需 WebSearch / X 间接源） | — |\n\n---\n\n### 1.3 Level 3：行业研究与数据\n\n> **本日未扫描**（周报/月报降频）。\n\n---\n\n### 1.4 Level 4：补充信源（HN）\n\n- **2026-12-04**：[Show HN: Turaen / Local-first AI coding workspace for Windows](https://turaen.com/) （17 pts / 3 comments）\n- **2026-12-02**：[Apple's FileMaker Pro Gaining Support for AI Coding Agents](https://www.macrumors.com/2026/12/02/filemaker-pro-ai-coding-agents/) （3 pts / 0 comments）\n- **2026-12-02**：[HarnessBoard: A living tracker of AI coding agent and model prices](https://harnessboard.dev/) （3 pts / 0 comments）\n- **2026-12-02**：[Do inconsistent docs hurt AI coding agents? – Microsoft for Developers](https://developer.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/) （2 pts / 0 comments）\n- **2026-12-04**：[We scanned 47 AI coding companies; 1 in 5 ships a retired AI model](https://www.qurren.com/reports/ai-companies-ship-retired-models) （1 pts / 0 comments）\n\n---\n\n## 附录：采集日志\n\n| 环节 | 状态 |\n|---|---|\n| GitHub Releases API | ✅ 5 条 |\n| HN Algolia API | ✅ 5 条 |\n| 生成时间 (UTC) | 2026-12-04 21:15 |\n\n*自动生成版 · 可在 Cursor 中基于本稿补充 Level 2 分析与专题*\n",
+  "level1_releases": [
+    {
+      "product": "OpenClaw",
+      "repo": "openclaw/openclaw",
+      "tag": "v2026.12.3",
+      "name": "openclaw 2026.12.3",
+      "published": "2026-12-05",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.3",
+      "summary": "## 2026.12.3",
+      "body_excerpt": "## 2026.12.3\n\n### Highlights\n\n- **Plugin install safety.** A plugin from an interrupted install cannot load until its capabilities have been approved. (#211376) Thanks @obviyus.\n- **Messaging access rules:** WhatsApp and Matrix deny messages when an allowlist has no usable entries, and linked senders keep their role when forwarding large batches. (#207441, #146433, #210083, #211304) Thanks @ericcurtin, @jalehman, @aniruddhaadak80, @eleqtrizit, and @obviyus.\n- **Model fallback without duplicate commands:** OpenClaw can recover when a model stalls on a tool call, try another backup when a CLI model cannot resume, and avoid rerunning commands after rate limits. (#209416, #210587, #210904) Thanks @daniel-lxs, @fuller-stack-dev, and @VACInc.\n- **Stop targets the running turn**, works even when the run has no chat source, reports what it stopped, and preserves queued or pending messages that were not accepted by that run. (#211205, #208887, #210632) Thanks @obviyus, @jalehman, and @vyctorbrzezowski.\n- **ACP history recovery.** Reopening a session restores earlier messages, including large chats, short chats with a large paste, and conversations continued after switching from Claude Code. (#210641, #210629, #211296, #211268, #211736, #211723, #211857, #211848) Thanks @daniel-lxs.\n- **Long-chat recovery:** Small-context chats recover when they run low on output space, checkpoints retain first-turn facts, and rejected Claude drafts stay out of history. (#210841, #210644, #210018) Thanks @VACInc and @daniel-lxs.\n- **Slack and Feishu thread continuity:** Follow-ups can reach a running turn, Feishu topics stay in one session, and Slack channel broadcasts get replies even when a bot started the thread. (#211261, #210140, #210095, #209722, #209858) Thanks @obviyus, @xiaoBai8512, @joey-41, and @daniel-lxs.\n- **Windows upgrade and reinstall recovery:** Doctor can restore a Gateway from an older npm installation, and reinstalling preserves a working Gateway login item. (#210283, #210149) Thanks @daniel-lxs.\n\n### Changes\n\n- **Gemini 4 in Talk.** Choose Gemini 4 Live for conversations and opt in to responses based on what your camera sees, or choose Gemini 4 Live Translate to hear incoming speech in your selected language instead of an assistant reply. The default Google Talk model is unchanged. (#211333) Thanks @fuller-stack-dev.\n- **Partial resets are opt-in.** If a newer database blocks a full reset, the prompt defaults to Cancel; unattended resets must use `--allow-parti",
+      "prerelease": false
+    },
+    {
+      "product": "Gemini CLI",
+      "repo": "google-gemini/gemini-cli",
+      "tag": "v0.73.0-nightly.20261205.g8ba1fdb29",
+      "name": "Release v0.73.0-nightly.20261205.g8ba1fdb29",
+      "published": "2026-12-05",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261205.g8ba1fdb29",
+      "summary": "## What's Changed",
+      "body_excerpt": "## What's Changed\n* refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30601\n* chore(deps): update workspace dependencies and sandbox runtime pins by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30594\n\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261204.gd2d10b90a...v0.73.0-nightly.20261205.g8ba1fdb29",
+      "prerelease": true
+    },
+    {
+      "product": "Claude Code",
+      "repo": "anthropics/claude-code",
+      "tag": "v2.1.337",
+      "name": "v2.1.337",
+      "published": "2026-12-04",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "summary": "## What's changed",
+      "body_excerpt": "## What's changed\n\n- Added `overflowY=\"scroll\"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown\n- Added `/plugin install <git address>` in the terminal: type or paste a `git@`, `https://` or `owner/repo` address to install a plugin and use it right away\n- Added picture cards for mods: in the terminal, a `Button` can hold `Box` and `Image` elements as one control\n- Added `built_in` to the MCP server details that hooks receive: Claude Desktop sets it on its own servers, some of which run commands or control the computer\n- Added \"Run in background\" for a running skill in Desktop, cloud and Remote Control sessions, except on third-party providers; `background: false` in its frontmatter keeps it in the conversation\n- Fixed more cases of Claude and artifact publish prompts calling an artifact private when other people can open it\n- Fixed Claude losing the git branch and status after a compaction in folders where `git status` is slow\n- Fixed multi-line commands copied from Claude's replies with their left margin not running correctly when pasted in shell mode\n- Fixed a long pasted `!` command running twice after pasting it again to expand it\n- Fixed a freeze when a long diff with tabs or thousands of small hunks was shown with syntax highlighting off\n- Fixed background sessions being restarted with \"Session not responding\" when they were only slow to start\n- Fixed worktree sessions and subagents refusing commands that name a path or branch such as `tests/eval` or `x/source`\n- Fixed `/loop` and other session-only scheduled tasks running twice after forking a session that is still open\n- Self-hosted runner: Fixed a resumed session getting no branch when git refuses its pushed branch under `--push-outcome-on-release`, unless the local branch has unpushed commits\n- Fixed empty Remote Control sessions staying in the session list after Claude Code was killed before the first prompt\n- Fixed session names splitting Persian, Urdu or Hindi words and joined emoji at a zero-width joiner or non-joiner\n- Fixed cloud and self-hosted sessions telling Claude a workflow was lost after a restart, when it could be resumed without rerunning its finished agents\n- Fixed an in-process teammate's spinner showing the lead's effort, and its compaction between turns running at the lead's effort, when the teammate has its own level\n- Fixed `/diff` showing \"No diff content\" instead of file changes when git's `color",
+      "prerelease": false
+    },
+    {
+      "product": "Codex",
+      "repo": "openai/codex",
+      "tag": "rust-v0.174.0",
+      "name": "0.174.0",
+      "published": "2026-12-04",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+      "summary": "## New Features",
+      "body_excerpt": "## New Features\n\n- Start a Cloud chat with `codex --cloud`, or reopen one with `codex resume --cloud`. Use `--env <ENV_ID>` to choose an environment for a new chat. The terminal also remembers the environment you select for each project. (#65063, #65033)\n- Browse local and connected Cloud tasks together in the Agent Command Center. With `features.tui_workspace` enabled, you can dock and resize the task list beside a full-screen conversation on wide terminals. (#64930, #62986, #62990)\n- Review `/diff` beside your chat and open file citations with the entire cited line range highlighted. Supported terminals also preview local Markdown images directly in replies. (#64258, #64211, #64254)\n- Choose Auto, Concise, Detailed, or None for reasoning summaries in new chats under **Sessions** in `/config`. OpenAI models default to Auto in the terminal. (#62904, #62905)\n- Terminal sign-in now offers guided setup for Google Cloud Vertex AI and custom gateways by default. Compatible HTTPS gateways can populate the model picker from their `/models` endpoint. (#64795, #64791, #63807)\n- `/status` opens a tabbed report with live usage, rate limits, and the active chat’s confirmed permissions. Copy an individual field or the whole report. (#64772, #64396)\n\n## Bug Fixes\n\n- After a Cloud disconnect, the terminal can recover missed replies even in long chats, preserve your draft, and wait to send queued messages until history catches up. Press `Ctrl+R` if automatic reconnection fails. (#64770, #64932, #63599)\n- Read-only chats retain their restrictions across repeated resumes. Linux and Windows sandboxes also enforce filesystem restrictions when the same directory is reachable through a symlink or junction. (#64829, #64415, #64416)\n- `codex exec` honors configured approvals for new chats and inherits the saved policy and reviewer when resuming or forking. It warns when a human reviewer is required and declines requests that need interactive approval. (#63515)\n- Interrupting a turn during startup preserves the accepted prompt in history and stops a resumable shell command that was still starting. (#63523, #64753)\n- Multiline pastes keep their line breaks and indentation in terminals that send pasted text as keystrokes, preventing a pasted newline from submitting the prompt early. (#63785)\n- Arabic and Hebrew text mixed with code, URLs, or numbers displays in the correct reading order in transcripts and resume previews. Copying preserves the original text. (#63844, #63845)\n\n## Doc",
+      "prerelease": false
+    },
+    {
+      "product": "Hermes Agent",
+      "repo": "NousResearch/hermes-agent",
+      "tag": "canary.20261204T064749Z-v0.23.6",
+      "name": "Hermes Agent canary canary.20261204T064749Z-v0.23.6",
+      "published": "2026-12-04",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261204T064749Z-v0.23.6",
+      "summary": "# Hermes Agent v0.23.6+canary.20261204T064749Z (canary.20261204T064749Z-v0.23.6)",
+      "body_excerpt": "# Hermes Agent v0.23.6+canary.20261204T064749Z (canary.20261204T064749Z-v0.23.6)\n\n**Release Date:** December 04, 2026\n\n<!-- HERMES_BUILDS_TABLE -->\n## Downloads\n\n### Hermes Desktop\n\n| OS | Architecture | Download |\n|---|---|---|\n| macOS | Apple Silicon (M-series) | [DMG](https://hermes-assets.nousresearch.com/releases/tag/canary.20261204T064749Z-v0.23.6/HermesBundled-0.23.6%2Bcanary.20261204T064749Z-mac-arm64.dmg) |\n| Windows | x86 (64-bit) | [MSIXBUNDLE (manual install and updates)](https://hermes-assets.nousresearch.com/releases/tag/canary.20261204T064749Z-v0.23.6/HermesBundled-0.23.6%2Bcanary.20261204T064749Z-win-x64.msixbundle) |\n| Windows | ARM (arm64 / aarch64) | [MSIXBUNDLE (manual install and updates)](https://hermes-assets.nousresearch.com/releases/tag/canary.20261204T064749Z-v0.23.6/HermesBundled-0.23.6%2Bcanary.20261204T064749Z-win-arm64.msixbundle) |\n\n### Native install/chat smoke\n\nDownload availability is independent of smoke status. Each result covers all native legs in that format group. Diagnostic Linux AppImage install/chat smokes run independently of the required table below; unsigned Store envelopes are not install-smoked. No-upload dry tags have no download handoff and are not smoke-qualified.\n\n| Packages | Smoke status |\n|---|---|\n| macOS DMG + ZIP (arm64) | Passed |\n| Windows MSIX (arm64) | Passed |\n| Windows MSIX (x64) | Passed |\n<!-- /HERMES_BUILDS_TABLE -->\n\n## ✨ Features\n\n- Plugin-catalog): update compartment to 4.17.0 ([`cd66e2af`](https://github.com/NousResearch/hermes-agent/commit/cd66e2af1fa391bd507b665282d9242d7cd91f0b)) — @MaxFreedomPollard\n- Mcp): flip auto protocol to SDK v2 server/discover-first with 2026-07-28 404 handling, extract fail-closed policy.py, warn on deprecated timing knobs, diff-reconcile CLI reload ([`60c82ecb`](https://github.com/NousResearch/hermes-agent/commit/60c82ecbb07c46a1bbe355aad0bc2606ff3fd55a)) — @alt-glitch\n- Mcp): simplify hermes mcp CLI (6 verbs + get/logout/--json), kill --connect-timeout, switch reload.mcp to diff reconcile ([`04cd5a8f`](https://github.com/NousResearch/hermes-agent/commit/04cd5a8fd342e1a2cd8f42ef979e8bfbad6a77c9)) — @alt-glitch\n- Plugin-catalog): add atria plugin ([`7a40c3e0`](https://github.com/NousResearch/hermes-agent/commit/7a40c3e0ac300d186dcc4f8bce54988ba267035a)) — @RahulGoyalCo\n- Desktop): hydrate sidebar subagent popover tasks from live-work roster ([`86099dd3`](https://github.com/NousResearch/hermes-agent/commit/86099dd30103f884430ffe00d94ab5b9d2dedd7c)) — @BearHud",
+      "prerelease": true
+    }
+  ],
+  "level2_people": [
+    "@karpathy",
+    "@bcherny",
+    "@sundarpichai",
+    "@sama",
+    "@gdb",
+    "@DarioAmodei"
+  ],
+  "level2_note": "raw 无人物搜索；无依据时 Level 2 标无新增，勿编造",
+  "level3_note": "本日未扫描行业报告（周报降频）",
+  "level4_hn": [
+    {
+      "title": "Show HN: Turaen / Local-first AI coding workspace for Windows",
+      "url": "https://turaen.com/",
+      "points": 17,
+      "comments": 3,
+      "created": "2026-12-04"
+    },
+    {
+      "title": "Port your codebase to Rust with AI coding agents",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "points": 12,
+      "comments": 2,
+      "created": "2026-12-04"
+    },
+    {
+      "title": "Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents",
+      "url": "https://uikits.tech",
+      "points": 6,
+      "comments": 2,
+      "created": "2026-12-05"
+    },
+    {
+      "title": "AI coding agents in 2027: market report on 40 tools",
+      "url": "https://vektormemory.com/blog/ai-coding-agents-2027",
+      "points": 2,
+      "comments": 0,
+      "created": "2026-12-05"
+    },
+    {
+      "title": "We scanned 47 AI coding companies; 1 in 5 ships a retired AI model",
+      "url": "https://www.qurren.com/reports/ai-companies-ship-retired-models",
+      "points": 1,
+      "comments": 0,
+      "created": "2026-12-04"
+    }
+  ]
+}
