@@ -1,0 +1,111 @@
+{
+  "briefing_date": "2026-12-10",
+  "period_start": "2026-12-08",
+  "period_end": "2026-12-10",
+  "previous_briefing_date": "2026-12-09",
+  "previous_briefing_excerpt": "# AI x 研发效能 每日简报 2026-12-09\n\n> 覆盖周期：2026-12-07 ~ 2026-12-09（上一期：2026-12-08）\n\n> **采集方式**：GitHub Actions 自动采集（Level 1 GitHub API + Level 4 HN API）｜Level 2/3 待人工或 API 密钥补充\n\n---\n\n## 头条速览\n\n1. **OpenClaw v2026.12.5**——## 2026.12.5\n2. **Claude Code v2.1.340**——## What's changed\n3. **Hermes Agent v1.0.0**——> [!NOTE]\n\n---\n\n## 一、AI 增强软件研发（AI4SE）\n\n### 1.1 Level 1：核心产品与工程更新\n\n#### 1️⃣ OpenClaw v2026.12.5（2026-12-08）\n\n## 2026.12.5\n\n来源：[v2026.12.5](https://github.com/openclaw/openclaw/releases/tag/v2026.12.5) — 2026-12-08\n\n#### 2️⃣ Claude Code v2.1.340（2026-12-08）\n\n## What's changed\n\n来源：[v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340) — 2026-12-08\n\n#### 3️⃣ Hermes Agent v1.0.0（2026-12-08）\n\n> [!NOTE]\n\n来源：[v1.0.0](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0) — 2026-12-08\n\n#### 4️⃣ Gemini CLI v0.73.0（2026-12-08）\n\n## What's Changed\n\n来源：[v0.73.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0) — 2026-12-08\n\n#### 5️⃣ Codex rust-v0.176.0-alpha.44（2026-12-08）\n\nRelease 0.176.0-alpha.44\n\n来源：[rust-v0.176.0-alpha.44](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.44) — 2026-12-08\n\n---\n\n### 1.2 Level 2：关键人物战略洞察\n\n| 人物 | 动态 | 日期 |\n|---|---|---|\n| @karpathy | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @bcherny | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @sundarpichai | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @sama | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @gdb | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @DarioAmodei | 自动采集未配置（需 WebSearch / X 间接源） | — |\n\n---\n\n### 1.3 Level 3：行业研究与数据\n\n> **本日未扫描**（周报/月报降频）。\n\n---\n\n### 1.4 Level 4：补充信源（HN）\n\n- **2026-12-08**：[Ringleader: Run, Track, and Share Your AI Coding Agents in One App](https://ringleader.dev/blog/introducing-ringleader/) （4 pts / 0 comments）\n- **2026-12-06**：[Anthropic's AI coding boom pushed it to replace Git](https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12) （2 pts / 0 comments）\n- **2026-12-08**：[Show HN: Open source Non-stop AI coding agent with auto API key rotation –VdevAI](https://github.com/vdevai/vdevai) （1 pts / 1 comments）\n- **2026-12-08**：[Show HN: Run time cost enforcement for AI coding agents – Claude Code and Codex](https://github.com/dhanushkumarsivaji/kerf-cli) （1 pts / 1 comments）\n- **2026-12-08**：[Show HN: Somnia, local-first memory for AI coding agents](https://github.com/Cliping2077/somnia) （1 pts / 0 comments）\n\n---\n\n## 附录：采集日志\n\n| 环节 | 状态 |\n|---|---|\n| GitHub Releases API | ✅ 5 条 |\n| HN Algolia API | ✅ 5 条 |\n| 生成时间 (UTC) | 2026-12-08 23:49 |\n\n*自动生成版 · 可在 Cursor 中基于本稿补充 Level 2 分析与专题*\n",
+  "level1_releases": [
+    {
+      "product": "OpenClaw",
+      "repo": "openclaw/openclaw",
+      "tag": "v2026.12.7",
+      "name": "openclaw 2026.12.7",
+      "published": "2026-12-09",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.7",
+      "summary": "<!-- openclaw-release-publication:docs-v1 -->",
+      "body_excerpt": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.7\n\n209 commits · 178 pull requests · 50 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain the same content, presented in two formats:\n\n- [Release notes](https://docs.openclaw.ai/releases/2026.12.7) — formatted for people.\n- [Changelog](https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.7.md) — plain Markdown for AI agents and tools.\n\n### Thanks\n\n[@5wdcsv75py-sys](https://github.com/5wdcsv75py-sys) [@abacha](https://github.com/abacha) [@ace50740-sketch](https://github.com/ace50740-sketch) [@alexph-dev](https://github.com/alexph-dev) [@Alix-007](https://github.com/Alix-007) [@anmol0b](https://github.com/anmol0b) [@BObereder](https://github.com/BObereder) [@brandon-julio-t](https://github.com/brandon-julio-t) [@ccboteful](https://github.com/ccboteful) [@ceckert](https://github.com/ceckert) [@dabase](https://github.com/dabase) [@daniel-lxs](https://github.com/daniel-lxs) [@davidcittadini](https://github.com/davidcittadini) [@EmilienM](https://github.com/EmilienM) [@etzelm](https://github.com/etzelm) [@freeqaz](https://github.com/freeqaz) [@freeqaz-openai](https://github.com/freeqaz-openai) [@griswomw2](https://github.com/griswomw2) [@hannesrudolph](https://github.com/hannesrudolph) [@hkfires](https://github.com/hkfires) [@huwei-xydt](https://github.com/huwei-xydt) [@jacobtomlinson](https://github.com/jacobtomlinson) [@jalehman](https://github.com/jalehman) [@JGSphaela](https://github.com/JGSphaela) [@joeykrug](https://github.com/joeykrug) [@joshavant](https://github.com/joshavant) [@jupiterkatz1989-coder](https://github.com/jupiterkatz1989-coder) [@KelTech-Services](https://github.com/KelTech-Services) [@mcdax](https://github.com/mcdax) [@MertBasar0](https://github.com/MertBasar0) [@moguangyu5-design](https://github.com/moguangyu5-design) [@mushuiyu886](https://github.com/mushuiyu886) [@obviyus](https://github.com/obviyus) [@ReidTait](https://github.com/ReidTait) [@RomneyDa](https://github.com/RomneyDa) [@sallyom](https://github.com/sallyom) [@slyckmb](https://github.com/slyckmb) [@steipete](https://github.com/steipete) [@sukhdeepjohar](https://github.com/sukhdeepjohar) [@SunnyShu0925](https://github.com/SunnyShu0925) [@VACInc](https://github.com/VACInc) [@vincentkoc](https://github.com/vincentkoc) [@vinny4820](https://github.com/vinny4820) [@vyctorbrzezowski](https://github.com/vyctorbrzezowski) [@woodsender](https://github.com",
+      "prerelease": false
+    },
+    {
+      "product": "Claude Code",
+      "repo": "anthropics/claude-code",
+      "tag": "v2.1.341",
+      "name": "v2.1.341",
+      "published": "2026-12-09",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "summary": "## What's changed",
+      "body_excerpt": "## What's changed\n\n- Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token\n- Fixed sessions starting in auto mode when `\"defaultMode\": \"default\"` is at the top level of your managed or user settings; they now start in manual mode\n- Fixed plugins and skills from your claude.ai account not syncing when `DISABLE_TELEMETRY` or `DO_NOT_TRACK` is set, or when your editor's telemetry is off in VS Code\n- Fixed remote MCP servers asking you to sign in again after several sessions used them at once, and your answer to a server's question sometimes being lost\n- Fixed images sometimes being dropped from the conversation\n- Fixed compaction failing in conversations with many large images, and some turns that read many large files ending with \"Autocompact is thrashing\"\n- Fixed scheduled tasks sometimes running in several sessions at once, or not running in a background session that was restarted\n- Fixed background sessions sometimes repeating their first prompt or a tool call after a restart\n- Fixed background sessions on macOS losing their sign-in and network access after you log out of your Mac; they now restart the next time you open `claude agents`\n- Fixed auto mode denying some actions on models such as Sonnet 5.5 and Haiku 5.5; its notice about billed safety checks now waits for your answer\n- Fixed \"Always allow\" rules being asked for again after you accept a plan in the desktop app or an IDE\n- Fixed resumed sessions sometimes missing earlier messages in `claude -p`, and refusing edits to files that hadn't changed\n- Fixed `claude -p` printing a blank line, instead of the error, when a built-in command such as `/compact` fails\n- Fixed `/model` and `/fast` sometimes saying that fast mode is on when it isn't\n- Fixed memory growing by a gigabyte or more when Claude edits large files many times in one turn, in the desktop app, VS Code and `claude -p`\n- Fixed Claude working outside its worktree after you rewind or edit a message in the desktop app\n- Fixed Claude's `pkill` commands on macOS sometimes ending other sessions in the desktop app\n- Fixed `claude doctor`, `claude update`, `/status` and plugin installs hanging for up to 10 minutes when npm or git doesn't respond\n- Fixed freezes when you expand a very large diff, import another agent's settings with thousands of MCP servers, or change thousands of files that a `FileChanged` hook watches\n- Fixed finished subagents not getting your m",
+      "prerelease": false
+    },
+    {
+      "product": "Codex",
+      "repo": "openai/codex",
+      "tag": "rust-v0.175.0",
+      "name": "0.175.0",
+      "published": "2026-12-09",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+      "summary": "## New Features",
+      "body_excerpt": "## New Features\n\n- Run Cloud tasks from scripts with `codex exec --cloud`, resume existing Cloud threads, and stream results as JSON. (#65586)\n- `/diff` now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdirectory. (#65094, #65211)\n- Set `tui.max_conversation_width` in `config.toml` to limit the width of conversations and the prompt box on wide terminals. (#65216)\n- Configure Unicode keyboard shortcuts and explore modifier combinations and action labels in the shortcut guide. (#65112, #65176)\n- View rate limits reported by custom model providers in `/status`. (#65091)\n- Agent Plugins can now declare hooks in `plugin.json` using the existing hook approval flow. (#65316)\n\n## Bug Fixes\n\n- Keep the TUI responsive while loading image previews or pasting images from the Windows clipboard in WSL. (#65079, #65083, #65362)\n- Restore Ctrl+C and Ctrl+D on non-ASCII keyboard layouts in supported terminals. (#65162)\n- Preserve directories supplied with `--add-dir` when starting local conversations and respect workspace changes made by other clients. (#65084, #65087)\n- Keep `--approve-for-me` from carrying over to later conversations opened with `/new` or `/resume`. (#65563)\n- Allow local `codex exec` runs on Unix to be interrupted even when an output pipe is blocked. (#65099)\n- Refresh terminal colors when switching themes, regaining focus, or returning from an external editor. (#65221, #65238)\n\n## Documentation\n\n- Document streaming assistant text and reading provider-specific spending limits through the app-server API. (#65167, #65193)\n- Explain how to select WebSocket transport for SSH tunnels on networks that block HTTP `CONNECT`. (#65212)\n\n## Chores\n\n- Deprecated `-c` and `--config` and restricted them to legacy configuration keys. Use dedicated flags or `config.toml` for other settings. (#65357)\n- Removed the legacy `codex cloud` and `codex apply` commands. Use `codex exec --cloud` for non-interactive Cloud runs. (#65173, #65586)\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.174.0...rust-v0.175.0\n\n- #65066 Validate config server policy before replacing login credentials @vishnu-oai\n- #65067 Trace per-step preparation for each tool contributor @wiltzius-openai\n- #65069 Reduce repeated work in filesystem sandbox path checks @dkovalenko-oai\n- #65070 Allow OTLP HTTP exports to approved destinations @karlr-openai\n- #65071 Allow larger text entries in Guardian context budgets @felixxia-oai\n- #65",
+      "prerelease": false
+    },
+    {
+      "product": "Hermes Agent",
+      "repo": "NousResearch/hermes-agent",
+      "tag": "v1.0.0",
+      "name": "Hermes Agent v1.0.0 — The Olympus Release",
+      "published": "2026-12-08",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+      "summary": "> [!NOTE]",
+      "body_excerpt": "> [!NOTE]\n> Published with waived test: `Full CI pipeline / Python tests / e2e` (test-harness reds, product path verified: core Gemini e2e expected the provider that moved to the google plugin (removed in #166103); one-off meta-ai catalog-refresh egress flake (#166114); Windows x64 in-app update succeeded and relaunched, harness then read an empty old install folder (#166115; arm64 leg passed), waived by @teknium1)\n> Published with waived test: `Windows signed-package acceptance (x64, https://hermes-assets.nousresearch.com/releases/tag/rc.3-... / packaged bundle (open-app-update)` (test-harness reds, product path verified: core Gemini e2e expected the provider that moved to the google plugin (removed in #166103); one-off meta-ai catalog-refresh egress flake (#166114); Windows x64 in-app update succeeded and relaunched, harness then read an empty old install folder (#166115; arm64 leg passed), waived by @teknium1)\n\n# Hermes Agent v1.0.0 — The Olympus Release\n\n**Release Date:** December 8, 2026\n**Since v0.23.0:** ~22,110 commits · ~5,345 merged PRs (about half of them plugin-catalog entries) · ~18,380 files changed · ~1,562,000 insertions · ~442,000 deletions · **~3,340 issues closed** · ~2,300 contributors\n\n> **The Olympus Release.** v0.22.0 got you through the door and v0.23.0 built the hearth everyone gathers around. 1.0 is the climb's summit: Hermes takes its seat as an agent you can leave running. The headline is a fully redesigned Desktop and Webapp, on by default, with your Hermes Cloud machines appearing on their own once you sign in. Under it, Hermes now behaves like something that lives on your machine for good: it starts at login, adds a messaging channel without a restart, waits for your work before it restarts, picks subagents back up after a crash, and keeps its prompt cache warm only while that saves you money. MCP gets one screen to steer every server, group chats span computers and can be reshaped mid-conversation, setup is one question with a free start, and the plugin catalog nearly tripled to over 2,900 entries. This release rolls up and fully documents the v0.23.1–v0.23.6 patch tags.\n\n<!-- HERMES_BUILDS_TABLE -->\n\n---\n\n## ✨ Highlights\n\n- **Let a remote or Cloud agent work on your own computer, only when you allow it** — When your agent runs somewhere else (a Hermes Cloud machine, an SSH box, a remote URL), it can now run terminal commands, read and edit files, and drive the screen on the computer where the Desktop app is open. It knows w",
+      "prerelease": false
+    },
+    {
+      "product": "Gemini CLI",
+      "repo": "google-gemini/gemini-cli",
+      "tag": "v0.73.0",
+      "name": "Release v0.73.0",
+      "published": "2026-12-08",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
+      "summary": "## What's Changed",
+      "body_excerpt": "## What's Changed\n* Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426\n* chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30428\n* fix(core): quote IDE CLI command path on Windows for cmd.exe by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30390\n* fix(core): normalize hook command names with leading environment variable assignments by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/30448\n* fix(core): inspect shell wrapper variants for command substitution and policy checks by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30451\n* fix(cli): cover all extension content in install and update consent by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30441\n* fix(core): enforce origin consistency and display endpoint origin in MCP OAuth flow by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30454\n* fix(core,cli): consistently support GOOGLE_CLOUD_PROJECT_ID fallback by @azarmajd in https://github.com/google-gemini/gemini-cli/pull/30493\n* fix(acp): implement session/close and advertise capability by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30568\n\n## New Contributors\n* @azarmajd made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30493\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.72.1...v0.73.0",
+      "prerelease": false
+    }
+  ],
+  "level2_people": [
+    "@karpathy",
+    "@bcherny",
+    "@sundarpichai",
+    "@sama",
+    "@gdb",
+    "@DarioAmodei"
+  ],
+  "level2_note": "raw 无人物搜索；无依据时 Level 2 标无新增，勿编造",
+  "level3_note": "本日未扫描行业报告（周报降频）",
+  "level4_hn": [
+    {
+      "title": "Ringleader: Run, Track, and Share Your AI Coding Agents in One App",
+      "url": "https://ringleader.dev/blog/introducing-ringleader/",
+      "points": 5,
+      "comments": 0,
+      "created": "2026-12-08"
+    },
+    {
+      "title": "Rex: Mitchell Hashimoto's New Terminal Built for AI Coding Agents",
+      "url": "https://www.mindstudio.ai/blog/rex-terminal-mitchell-hashimoto",
+      "points": 2,
+      "comments": 0,
+      "created": "2026-12-09"
+    },
+    {
+      "title": "Harness engineering patterns for building with AI coding tools",
+      "url": "https://www.jereme.net/writings/harness-engineering-patterns",
+      "points": 2,
+      "comments": 0,
+      "created": "2026-12-09"
+    },
+    {
+      "title": "Show HN: Open source Non-stop AI coding agent with auto API key rotation –VdevAI",
+      "url": "https://github.com/vdevai/vdevai",
+      "points": 1,
+      "comments": 1,
+      "created": "2026-12-08"
+    },
+    {
+      "title": "Show HN: Run time cost enforcement for AI coding agents – Claude Code and Codex",
+      "url": "https://github.com/dhanushkumarsivaji/kerf-cli",
+      "points": 1,
+      "comments": 1,
+      "created": "2026-12-08"
+    }
+  ]
+}
