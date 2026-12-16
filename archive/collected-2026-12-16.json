@@ -1,0 +1,111 @@
+{
+  "briefing_date": "2026-12-16",
+  "period_start": "2026-12-14",
+  "period_end": "2026-12-16",
+  "previous_briefing_date": "2026-12-15",
+  "previous_briefing_excerpt": "# AI x 研发效能 每日简报 2026-12-15\n\n> 覆盖周期：2026-12-13 ~ 2026-12-15（上一期：2026-12-14）\n\n> **采集方式**：GitHub Actions 自动采集（Level 1 GitHub API + Level 4 HN API）｜Level 2/3 待人工或 API 密钥补充\n\n---\n\n## 头条速览\n\n1. **Gemini CLI v0.75.0-nightly.20261215.ga637190d5**——## What's Changed\n2. **Codex rust-v0.179.0-alpha.3**——Release 0.179.0-alpha.3\n3. **OpenClaw v2026.12.11**——<!-- openclaw-release-publication:docs-v1 -->\n\n---\n\n## 一、AI 增强软件研发（AI4SE）\n\n### 1.1 Level 1：核心产品与工程更新\n\n#### 1️⃣ Gemini CLI v0.75.0-nightly.20261215.ga637190d5（2026-12-15）\n\n## What's Changed\n\n来源：[v0.75.0-nightly.20261215.ga637190d5](https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261215.ga637190d5) — 2026-12-15\n\n#### 2️⃣ Codex rust-v0.179.0-alpha.3（2026-12-15）\n\nRelease 0.179.0-alpha.3\n\n来源：[rust-v0.179.0-alpha.3](https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.3) — 2026-12-15\n\n#### 3️⃣ OpenClaw v2026.12.11（2026-12-14）\n\n<!-- openclaw-release-publication:docs-v1 -->\n\n来源：[v2026.12.11](https://github.com/openclaw/openclaw/releases/tag/v2026.12.11) — 2026-12-14\n\n#### 4️⃣ Claude Code v2.1.347（2026-12-14）\n\n## What's changed\n\n来源：[v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) — 2026-12-14\n\n#### 5️⃣ Hermes Agent v1.0.4（2026-12-14）\n\n# Hermes Agent v1.0.4\n\n来源：[v1.0.4](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4) — 2026-12-14\n\n---\n\n### 1.2 Level 2：关键人物战略洞察\n\n| 人物 | 动态 | 日期 |\n|---|---|---|\n| @karpathy | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @bcherny | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @sundarpichai | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @sama | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @gdb | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @DarioAmodei | 自动采集未配置（需 WebSearch / X 间接源） | — |\n\n---\n\n### 1.3 Level 3：行业研究与数据\n\n> **本日未扫描**（周报/月报降频）。\n\n---\n\n### 1.4 Level 4：补充信源（HN）\n\n- **2026-12-14**：[Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch](https://www.mjanssen.nl/devbeacon/) （10 pts / 0 comments）\n- **2026-12-13**：[The Superpowers plugin is probably making your AI coding agent worse](https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/) （9 pts / 1 comments）\n- **2026-12-14**：[Ask HN: What is your AI coding setup now?](https://news.ycombinator.com/item?id=50890166) （3 pts / 2 comments）\n- **2026-12-13**：[The Superpowers plugin is probably making your AI coding agent worse](https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/) （3 pts / 0 comments）\n- **2026-12-12**：[Show HN: Agent Instincts – judgment reflexes for AI coding agents](https://github.com/Nom-nom-hub/agent-instincts) （3 pts / 0 comments）\n\n---\n\n## 附录：采集日志\n\n| 环节 | 状态 |\n|---|---|\n| GitHub Releases API | ✅ 5 条 |\n| HN Algolia API | ✅ 5 条 |\n| 生成时间 (UTC) | 2026-12-15 10:23 |\n\n*自动生成版 · 可在 Cursor 中基于本稿补充 Level 2 分析与专题*\n",
+  "level1_releases": [
+    {
+      "product": "OpenClaw",
+      "repo": "openclaw/openclaw",
+      "tag": "v2026.12.12",
+      "name": "openclaw 2026.12.12",
+      "published": "2026-12-15",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12",
+      "summary": "<!-- openclaw-release-publication:docs-v1 -->",
+      "body_excerpt": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.12\n\n2,017 commits · 1,278 pull requests · 200 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain the same content, presented in two formats:\n\n- [Release notes](https://docs.openclaw.ai/releases/2026.12.12) — formatted for people.\n- [Changelog](https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.12.md) — plain Markdown for AI agents and tools.\n\n[Tagged contribution record](https://github.com/openclaw/openclaw/blob/v2026.12.12/CHANGELOG/records/2026.12.12.md#complete-contribution-record)\n\n### Thanks\n\n[@1052326311](https://github.com/1052326311) [@4140leal-cw](https://github.com/4140leal-cw) [@aatreya](https://github.com/aatreya) [@abacha](https://github.com/abacha) [@Agent-Aurelius](https://github.com/Agent-Aurelius) [@ainucleus555](https://github.com/ainucleus555) [@alexph-dev](https://github.com/alexph-dev) [@Alix-007](https://github.com/Alix-007) [@angristan](https://github.com/angristan) [@Animeoogway](https://github.com/Animeoogway) [@anmol0b](https://github.com/anmol0b) [@antoinegaubil](https://github.com/antoinegaubil) [@aosolao](https://github.com/aosolao) [@ArcueidMP](https://github.com/ArcueidMP) [@bajiaoshan](https://github.com/bajiaoshan) [@barnaby-coder](https://github.com/barnaby-coder) [@blackneoo](https://github.com/blackneoo) [@blexibot](https://github.com/blexibot) [@boeingchoco](https://github.com/boeingchoco) [@borealisalastor-byte](https://github.com/borealisalastor-byte) [@brandon-julio-t](https://github.com/brandon-julio-t) [@brandonulrich](https://github.com/brandonulrich) [@brokemac79](https://github.com/brokemac79) [@ccclucky](https://github.com/ccclucky) [@ceckert](https://github.com/ceckert) [@chapati23](https://github.com/chapati23) [@ChenGuoShun1979](https://github.com/ChenGuoShun1979) [@Companion](https://github.com/Companion) [@cxwithyxy](https://github.com/cxwithyxy) [@damon80q](https://github.com/damon80q) [@daniel-lxs](https://github.com/daniel-lxs) [@danieliyahu1](https://github.com/danieliyahu1) [@dankarization](https://github.com/dankarization) [@daveapex](https://github.com/daveapex) [@davidcittadini](https://github.com/davidcittadini) [@Davidnovarro](https://github.com/Davidnovarro) [@deeperid](https://github.com/deeperid) [@DerekOpenClaw](https://github.com/DerekOpenClaw) [@desksk](https://github.com/desksk) [@digitalfrost84](https://github.com/digitalfrost84) [@DonnieFi](https://github.c",
+      "prerelease": false
+    },
+    {
+      "product": "Claude Code",
+      "repo": "anthropics/claude-code",
+      "tag": "v2.1.348",
+      "name": "v2.1.348",
+      "published": "2026-12-15",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+      "summary": "## What's changed",
+      "body_excerpt": "## What's changed\n\n- Added `attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file path for each image\n- Added keys to select text and open links in fullscreen mode: `Shift+Left` at an empty prompt shows a cursor to select from, and `Ctrl+]` opens the link under it\n- Added `CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP`: with it set, `claude -p` restores a damaged `~/.claude.json` from its newest good backup instead of exiting\n- Added a warning on stderr when `claude -p` continues although a managed hook couldn't run, timed out or returned invalid JSON (on Windows, only with text output in a terminal)\n- Added a note field to permission prompts in screen reader mode. Select an option, then press Tab\n- Windows: Added a check that refuses an `rm` of your home folder typed directly in a Git Bash command, though not one in a script, `bash -c` or PowerShell\n- Fixed some HTTP MCP servers losing their tools after a short network loss (regression in 2.1.347)\n- Fixed every message failing on newer models behind a gateway or cloud proxy that refuses a new beta header with a 403 naming it (regression in 2.1.347)\n- Fixed Claude restarting a background command, agent, monitor or MCP call that you had stopped, after the app restarts or you reopen the session\n- Fixed the usage limit message repeating each time a background command, scheduled task, teammate or other notice woke Claude at the limit\n- Fixed messages typed during `/compact` or a `!` command being sent as separate turns, one per message\n- Fixed Claude removing passwords and codes from auto memory after you had asked it to remember them, in conversations started on 2.1.341 through 2.1.346\n- Fixed auto mode blocking steps of a plan that you had just approved in the terminal, VS Code or Claude Desktop's Code tab\n- Fixed auto mode refusing Claude's first edit to common project files, such as `package.json`, just because your `PreToolUse` or `PermissionRequest` hooks mention them (regression in 2.1.346)\n- Fixed auto mode refusing some Bash commands that delete nothing as dangerous removals\n- Fixed Claude waiting indefinitely when told to continue only after a background subagent completes\n- Fixed auto mode behind a gateway sending a message up to 13 times when the gateway refuses it with an unexplained 400 or 422 later in a session (regression in 2.1.347)\n- Fixed a slow commit or push being moved to the background when a subagent reported back, where a failing com",
+      "prerelease": false
+    },
+    {
+      "product": "Gemini CLI",
+      "repo": "google-gemini/gemini-cli",
+      "tag": "v0.74.0",
+      "name": "Release v0.74.0",
+      "published": "2026-12-15",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0",
+      "summary": "## What's Changed",
+      "body_excerpt": "## What's Changed\n* fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in https://github.com/google-gemini/gemini-cli/pull/30415\n* refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30601\n* chore(deps): update workspace dependencies and sandbox runtime pins by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30594\n* chore(gcp): tag superseded sandbox images with update-available lifecycle tags by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30629\n* chore(docker): omit global npm/npx from default sandbox image and document opt-in by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30672\n* fix(patch): cherry-pick 35ffa2f to release/v0.74.0-preview.0-pr-30711 to patch version v0.74.0-preview.0 and create version 0.74.0-preview.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30836\n\n## New Contributors\n* @sanvisasanapuri made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30415\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0...v0.74.0",
+      "prerelease": false
+    },
+    {
+      "product": "Codex",
+      "repo": "openai/codex",
+      "tag": "rust-v0.178.0",
+      "name": "0.178.0",
+      "published": "2026-12-15",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+      "summary": "## New Features",
+      "body_excerpt": "## New Features\n\n- New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose **Try in this thread** to switch without changing your saved default. (#67276, #67370, #67380)\n- In supported chats, run `/goal` on its own, then send your task. Use `/persistent` to toggle Persistent mode and `Tab` to steer the current turn, even while it sleeps. (#67312, #67313, #67314, #67315)\n- Windows users can now open Cloud chats through the experimental `/agents` integration. In Cloud chats, type `$` to choose uploaded skills, built-in ChatGPT skills, or skills from installed plugins. (#66826, #66867, #66941, #67294)\n- Choose a custom MCP footer from `/statusline` in local chats without enabling an experimental setting or restarting Codex. (#66774)\n- `/status` shows monthly spending for supported providers and gateways. Codex warns you at 70% and 85% of your spending limit. (#66752, #66772, #66783)\n- `codex exec --json` reports previously missing tool calls, hook prompts, and subagent activity. It also labels warnings so scripts can distinguish them from errors. (#66906)\n\n## Bug Fixes\n\n- Switching, resuming, or forking chats preserves each chat’s permissions and workspace folders. Codex holds queued prompts if it can’t confirm a permission change after reconnecting. (#67507, #67508, #67511, #67512, #67519)\n- `codex exec resume` and `codex exec fork` retain the saved model, provider, and reasoning effort unless overridden. Both now append piped input to an explicit prompt. (#66960, #67523)\n- `codex exec` waits for an active goal’s follow-up turns before returning the final answer. (#66928)\n- Reconnecting to Cloud recovers missed replies and keeps your draft editable. Codex holds messages for review when it can’t tell whether they were delivered. (#67295, #67361)\n- Linux and macOS sandboxes keep protected workspace metadata read-only when writable folders overlap. (#66733, #67048, #67096)\n- On Unix, Codex now stops child processes left behind by local MCP servers during shutdown or after startup fails. (#66779)\n\n## Documentation\n\n- The custom status line guide explains how to check which UI elements a Codex client supports and handle older clients. (#66773)\n- The app-server reference shows how to load images and tool output on demand when reading chat history. (#66785, #67260)\n\n## Chores\n\n- Linux x86-64 musl builds now run on older CPUs that lack AVX or BMI2. (#66998)\n- The exec server now handles up to 32 requests per co",
+      "prerelease": false
+    },
+    {
+      "product": "Hermes Agent",
+      "repo": "NousResearch/hermes-agent",
+      "tag": "v1.0.4",
+      "name": "Hermes Agent v1.0.4",
+      "published": "2026-12-14",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4",
+      "summary": "# Hermes Agent v1.0.4",
+      "body_excerpt": "# Hermes Agent v1.0.4\n\n**Release Date:** December 13, 2026\n\n> Patch release. This tag rolls up the ~146 PRs merged since v1.0.3 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this window ship with v1.1.0.\n\n<!-- HERMES_BUILDS_TABLE -->\n\n## About this release\n\nMeasured at commit `3158e0779add`, the window since v1.0.3 contains **480 non-merge commits** across **1,353 changed files** (+59,788 / −14,989), **146 merged PRs** and **49 closed issues**.\n\nAlso in the window, undocumented here on purpose: composer autocomplete from past prompts, like the CLI; model lists that refresh when opened instead of on a timer; live mic words and a waveform in voice calls, Voice Chat and dictation; Dictate as one on/off switch with live words; clearer copy on which voice call the call button starts; About & Updates listing every machine once with its own version and Update button; signing in to CLI-backed providers (and adding more accounts) from the desktop app; remote execution on this computer as a plain On/Off switch; plugin auto-update on by default, with a note on what it did; free-trial countdown and sign-in copy; Responses-API `compaction_trigger` for manual `/compress` on eligible routes; a cross-process lock and compare-and-set for config writes; `security.require_https_downloads` to opt out of the plain-http npm mirror; a one-click dismiss for goals that went stale; and less idle polling in the desktop app's subagent and worktree panels.\n\n**Full curated release notes for this window ship with v1.1.0**, which will document everything from v1.0.0 onward — highlights, feature areas, and complete contributor credits. Nothing in this window is skipped.\n\n## Updating\n\n- Desktop app (.dmg / .exe / AppImage): updates itself, or download it from the table above.\n- Microsoft Store app: updates through the Store.\n- Windows desktop app on v1.0.3: after the in-app update finishes, open Hermes again from Start. v1.0.3's updater installs v1.0.4 but cannot reopen it; nothing is lost. From v1.0.4 on, the app reopens itself after updating.\n- CLI: `hermes update`, or re-run the installer one-liner.\n- Docker / Hermes Cloud: `nousresearch/hermes-agent:stable` (or `:latest`).\n\n**Full Changelog**: [v1.0.3...v1.0.4](https://github.com/NousResearch/hermes-agent/compare/v1.0.3...v1.0.4)\n\n> [!NOTE]\n> Published with auto-waived test: `Full CI pipe",
+      "prerelease": false
+    }
+  ],
+  "level2_people": [
+    "@karpathy",
+    "@bcherny",
+    "@sundarpichai",
+    "@sama",
+    "@gdb",
+    "@DarioAmodei"
+  ],
+  "level2_note": "raw 无人物搜索；无依据时 Level 2 标无新增，勿编造",
+  "level3_note": "本日未扫描行业报告（周报降频）",
+  "level4_hn": [
+    {
+      "title": "Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch",
+      "url": "https://www.mjanssen.nl/devbeacon/",
+      "points": 10,
+      "comments": 0,
+      "created": "2026-12-14"
+    },
+    {
+      "title": "The Superpowers plugin is probably making your AI coding agent worse",
+      "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
+      "points": 9,
+      "comments": 1,
+      "created": "2026-12-13"
+    },
+    {
+      "title": "Ask HN: What is your AI coding setup now?",
+      "url": "https://news.ycombinator.com/item?id=50890166",
+      "points": 4,
+      "comments": 3,
+      "created": "2026-12-14"
+    },
+    {
+      "title": "What AI coding agents leave behind in 20k popular GitHub repos",
+      "url": "https://offleash-sec.github.io/offleash/",
+      "points": 4,
+      "comments": 1,
+      "created": "2026-12-15"
+    },
+    {
+      "title": "The Superpowers plugin is probably making your AI coding agent worse",
+      "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
+      "points": 4,
+      "comments": 0,
+      "created": "2026-12-16"
+    }
+  ]
+}
