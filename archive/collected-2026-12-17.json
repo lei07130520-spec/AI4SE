@@ -1,0 +1,111 @@
+{
+  "briefing_date": "2026-12-17",
+  "period_start": "2026-12-15",
+  "period_end": "2026-12-17",
+  "previous_briefing_date": "2026-12-16",
+  "previous_briefing_excerpt": "# AI x 研发效能 每日简报 2026-12-16\n\n> 覆盖周期：2026-12-14 ~ 2026-12-16（上一期：2026-12-15）\n\n> **采集方式**：GitHub Actions 自动采集（Level 1 GitHub API + Level 4 HN API）｜Level 2/3 待人工或 API 密钥补充\n\n---\n\n## 头条速览\n\n1. **OpenClaw v2026.12.12**——<!-- openclaw-release-publication:docs-v1 -->\n2. **Claude Code v2.1.348**——## What's changed\n3. **Gemini CLI v0.74.0**——## What's Changed\n\n---\n\n## 一、AI 增强软件研发（AI4SE）\n\n### 1.1 Level 1：核心产品与工程更新\n\n#### 1️⃣ OpenClaw v2026.12.12（2026-12-15）\n\n<!-- openclaw-release-publication:docs-v1 -->\n\n来源：[v2026.12.12](https://github.com/openclaw/openclaw/releases/tag/v2026.12.12) — 2026-12-15\n\n#### 2️⃣ Claude Code v2.1.348（2026-12-15）\n\n## What's changed\n\n来源：[v2.1.348](https://github.com/anthropics/claude-code/releases/tag/v2.1.348) — 2026-12-15\n\n#### 3️⃣ Gemini CLI v0.74.0（2026-12-15）\n\n## What's Changed\n\n来源：[v0.74.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0) — 2026-12-15\n\n#### 4️⃣ Codex rust-v0.178.0（2026-12-15）\n\n## New Features\n\n来源：[rust-v0.178.0](https://github.com/openai/codex/releases/tag/rust-v0.178.0) — 2026-12-15\n\n#### 5️⃣ Hermes Agent v1.0.4（2026-12-14）\n\n# Hermes Agent v1.0.4\n\n来源：[v1.0.4](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4) — 2026-12-14\n\n---\n\n### 1.2 Level 2：关键人物战略洞察\n\n| 人物 | 动态 | 日期 |\n|---|---|---|\n| @karpathy | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @bcherny | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @sundarpichai | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @sama | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @gdb | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @DarioAmodei | 自动采集未配置（需 WebSearch / X 间接源） | — |\n\n---\n\n### 1.3 Level 3：行业研究与数据\n\n> **本日未扫描**（周报/月报降频）。\n\n---\n\n### 1.4 Level 4：补充信源（HN）\n\n- **2026-12-14**：[Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch](https://www.mjanssen.nl/devbeacon/) （10 pts / 0 comments）\n- **2026-12-13**：[The Superpowers plugin is probably making your AI coding agent worse](https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/) （9 pts / 1 comments）\n- **2026-12-14**：[Ask HN: What is your AI coding setup now?](https://news.ycombinator.com/item?id=50890166) （4 pts / 3 comments）\n- **2026-12-15**：[What AI coding agents leave behind in 20k popular GitHub repos](https://offleash-sec.github.io/offleash/) （4 pts / 1 comments）\n- **2026-12-16**：[The Superpowers plugin is probably making your AI coding agent worse](https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/) （4 pts / 0 comments）\n\n---\n\n## 附录：采集日志\n\n| 环节 | 状态 |\n|---|---|\n| GitHub Releases API | ✅ 5 条 |\n| HN Algolia API | ✅ 5 条 |\n| 生成时间 (UTC) | 2026-12-16 06:10 |\n\n*自动生成版 · 可在 Cursor 中基于本稿补充 Level 2 分析与专题*\n",
+  "level1_releases": [
+    {
+      "product": "OpenClaw",
+      "repo": "openclaw/openclaw",
+      "tag": "v2026.12.13",
+      "name": "openclaw 2026.12.13",
+      "published": "2026-12-16",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.13",
+      "summary": "<!-- openclaw-release-publication:docs-v1 -->",
+      "body_excerpt": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.13\n\n162 commits · 121 pull requests · 49 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain the same content, presented in two formats:\n\n- [Release notes](https://docs.openclaw.ai/releases/2026.12.13) — formatted for people.\n- [Changelog](https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.13.md) — plain Markdown for AI agents and tools.\n\n### Thanks\n\n[@ai-admin-panel](https://github.com/ai-admin-panel) [@alexph-dev](https://github.com/alexph-dev) [@Alix-007](https://github.com/Alix-007) [@angristan](https://github.com/angristan) [@anmol0b](https://github.com/anmol0b) [@brandon-julio-t](https://github.com/brandon-julio-t) [@daniel-lxs](https://github.com/daniel-lxs) [@DonnieFi](https://github.com/DonnieFi) [@e-jung](https://github.com/e-jung) [@etzelm](https://github.com/etzelm) [@hannesrudolph](https://github.com/hannesrudolph) [@harjothkhara](https://github.com/harjothkhara) [@hbgangcn1](https://github.com/hbgangcn1) [@holgergruenhagen](https://github.com/holgergruenhagen) [@itsnimbus](https://github.com/itsnimbus) [@jalehman](https://github.com/jalehman) [@jesse-merhi](https://github.com/jesse-merhi) [@joshavant](https://github.com/joshavant) [@Joshdevchair](https://github.com/Joshdevchair) [@kesslerio](https://github.com/kesslerio) [@kevinlin-openai](https://github.com/kevinlin-openai) [@kitiyeung](https://github.com/kitiyeung) [@kolezka](https://github.com/kolezka) [@lhy-dcf](https://github.com/lhy-dcf) [@LiuwqGit](https://github.com/LiuwqGit) [@lodekeeper](https://github.com/lodekeeper) [@lwdreamroom](https://github.com/lwdreamroom) [@mmaps](https://github.com/mmaps) [@mushuiyu886](https://github.com/mushuiyu886) [@NovaeonStudio](https://github.com/NovaeonStudio) [@obviyus](https://github.com/obviyus) [@Patrick-Erichsen](https://github.com/Patrick-Erichsen) [@rgoza1996](https://github.com/rgoza1996) [@RomneyDa](https://github.com/RomneyDa) [@samiralibabic](https://github.com/samiralibabic) [@shayshimon](https://github.com/shayshimon) [@stealthybear](https://github.com/stealthybear) [@steipete](https://github.com/steipete) [@SunnyShu0925](https://github.com/SunnyShu0925) [@taihartman](https://github.com/taihartman) [@VACInc](https://github.com/VACInc) [@vincentkoc](https://github.com/vincentkoc) [@vinny4820](https://github.com/vinny4820) [@vyctorbrzezowski](https://github.com/vyctorbrzezowski) [@woodmanlegion](https://gith",
+      "prerelease": false
+    },
+    {
+      "product": "Claude Code",
+      "repo": "anthropics/claude-code",
+      "tag": "v2.1.350",
+      "name": "v2.1.350",
+      "published": "2026-12-16",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+      "summary": "## What's changed",
+      "body_excerpt": "## What's changed\n\n- Bug fixes and reliability improvements",
+      "prerelease": false
+    },
+    {
+      "product": "Hermes Agent",
+      "repo": "NousResearch/hermes-agent",
+      "tag": "v1.0.5",
+      "name": "Hermes Agent v1.0.5",
+      "published": "2026-12-16",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.5",
+      "summary": "# Hermes Agent v1.0.5",
+      "body_excerpt": "# Hermes Agent v1.0.5\n\n**Release Date:** December 16, 2026\n\n> This patch rolls up 358 PRs merged since v1.0.4 for the CLI, desktop apps, Microsoft Store, Docker and Hermes Cloud. Full curated notes follow in v1.1.0.\n\n<!-- HERMES_BUILDS_TABLE -->\n\n## Desktop downloads\n\n| Platform | Installer |\n|---|---|\n| macOS · Apple Silicon | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.0.5/HermesBundled-1.0.5-mac-arm64.dmg) |\n| Windows · Universal | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.0.5/HermesBundled-2026.8388.516.0-win.msixbundle) |\n| Windows · x64 | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.0.5/HermesBundled-1.0.5-win-x64.msixbundle) |\n| Windows · ARM64 | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.0.5/HermesBundled-1.0.5-win-arm64.msixbundle) |\n| Linux · x64 | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.0.5/HermesBundled-1.0.5-linux-x86_64.AppImage) |\n| Linux · ARM64 | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.0.5/HermesBundled-1.0.5-linux-arm64.AppImage) |\n\n\n## About this release\n\nMeasured at commit `e84079c39520`, the window since v1.0.4 contains **1,413 non-merge commits** across **1,694 changed files** (+67,467 / −12,060), **358 merged PRs** and **44 closed issues**.\n\nDesktop now keeps the latest reply in view when a long chat resizes. Scrolling up still lets you hold your place.\n\nPlugins can now keep skill edits out of automatic background reviews.\n\nThis patch includes named SSH machines as agent devices, the `hermes machines` command, Cloud machine labels on hover, adjustable completion sound volume, an option to disable sidebar reveal on hover, Codex quota reset times, Kling 4.5 Preview, HappyWan reference audio, video end frames, camera controls and new plugin catalog entries.\n\n**The v1.1.0 release notes will cover every patch since v1.0.0**, with highlights and full contributor credits.\n\n## Updating\n\n- Desktop (macOS, Windows and Linux): use the built-in updater or download a build from the table above.\n- Microsoft Store: update through the Store.\n- CLI: run `hermes update` or rerun the installer.\n- Docker / Hermes Cloud: use `nousresearch/hermes-agent:stable` or `:latest`.\n\n**Full Changelog**: [v1.0.4...v1.0.5](https://github.com/NousResearch/hermes-agent/compare/v1.0.4...v1.0.5)",
+      "prerelease": false
+    },
+    {
+      "product": "Gemini CLI",
+      "repo": "google-gemini/gemini-cli",
+      "tag": "v0.74.0",
+      "name": "Release v0.74.0",
+      "published": "2026-12-15",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0",
+      "summary": "## What's Changed",
+      "body_excerpt": "## What's Changed\n* fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in https://github.com/google-gemini/gemini-cli/pull/30415\n* refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30601\n* chore(deps): update workspace dependencies and sandbox runtime pins by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30594\n* chore(gcp): tag superseded sandbox images with update-available lifecycle tags by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30629\n* chore(docker): omit global npm/npx from default sandbox image and document opt-in by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30672\n* fix(patch): cherry-pick 35ffa2f to release/v0.74.0-preview.0-pr-30711 to patch version v0.74.0-preview.0 and create version 0.74.0-preview.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30836\n\n## New Contributors\n* @sanvisasanapuri made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30415\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0...v0.74.0",
+      "prerelease": false
+    },
+    {
+      "product": "Codex",
+      "repo": "openai/codex",
+      "tag": "rust-v0.178.0",
+      "name": "0.178.0",
+      "published": "2026-12-15",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+      "summary": "## New Features",
+      "body_excerpt": "## New Features\n\n- New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose **Try in this thread** to switch without changing your saved default. (#67276, #67370, #67380)\n- In supported chats, run `/goal` on its own, then send your task. Use `/persistent` to toggle Persistent mode and `Tab` to steer the current turn, even while it sleeps. (#67312, #67313, #67314, #67315)\n- Windows users can now open Cloud chats through the experimental `/agents` integration. In Cloud chats, type `$` to choose uploaded skills, built-in ChatGPT skills, or skills from installed plugins. (#66826, #66867, #66941, #67294)\n- Choose a custom MCP footer from `/statusline` in local chats without enabling an experimental setting or restarting Codex. (#66774)\n- `/status` shows monthly spending for supported providers and gateways. Codex warns you at 70% and 85% of your spending limit. (#66752, #66772, #66783)\n- `codex exec --json` reports previously missing tool calls, hook prompts, and subagent activity. It also labels warnings so scripts can distinguish them from errors. (#66906)\n\n## Bug Fixes\n\n- Switching, resuming, or forking chats preserves each chat’s permissions and workspace folders. Codex holds queued prompts if it can’t confirm a permission change after reconnecting. (#67507, #67508, #67511, #67512, #67519)\n- `codex exec resume` and `codex exec fork` retain the saved model, provider, and reasoning effort unless overridden. Both now append piped input to an explicit prompt. (#66960, #67523)\n- `codex exec` waits for an active goal’s follow-up turns before returning the final answer. (#66928)\n- Reconnecting to Cloud recovers missed replies and keeps your draft editable. Codex holds messages for review when it can’t tell whether they were delivered. (#67295, #67361)\n- Linux and macOS sandboxes keep protected workspace metadata read-only when writable folders overlap. (#66733, #67048, #67096)\n- On Unix, Codex now stops child processes left behind by local MCP servers during shutdown or after startup fails. (#66779)\n\n## Documentation\n\n- The custom status line guide explains how to check which UI elements a Codex client supports and handle older clients. (#66773)\n- The app-server reference shows how to load images and tool output on demand when reading chat history. (#66785, #67260)\n\n## Chores\n\n- Linux x86-64 musl builds now run on older CPUs that lack AVX or BMI2. (#66998)\n- The exec server now handles up to 32 requests per co",
+      "prerelease": false
+    }
+  ],
+  "level2_people": [
+    "@karpathy",
+    "@bcherny",
+    "@sundarpichai",
+    "@sama",
+    "@gdb",
+    "@DarioAmodei"
+  ],
+  "level2_note": "raw 无人物搜索；无依据时 Level 2 标无新增，勿编造",
+  "level3_note": "本日未扫描行业报告（周报降频）",
+  "level4_hn": [
+    {
+      "title": "Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch",
+      "url": "https://www.mjanssen.nl/devbeacon/",
+      "points": 10,
+      "comments": 0,
+      "created": "2026-12-14"
+    },
+    {
+      "title": "The Superpowers plugin is probably making your AI coding agent worse",
+      "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
+      "points": 5,
+      "comments": 0,
+      "created": "2026-12-16"
+    },
+    {
+      "title": "Ask HN: What is your AI coding setup now?",
+      "url": "https://news.ycombinator.com/item?id=50890166",
+      "points": 4,
+      "comments": 3,
+      "created": "2026-12-14"
+    },
+    {
+      "title": "What AI coding agents leave behind in 20k popular GitHub repos",
+      "url": "https://offleash-sec.github.io/offleash/",
+      "points": 4,
+      "comments": 1,
+      "created": "2026-12-15"
+    },
+    {
+      "title": "Minutes to 15 Seconds for 1 Cent a Run: Rebuilding CI for AI Coding Agents",
+      "url": "https://servletcloud.github.io/blog/2026/12/15/rebuilding-ci-for-ai-coding-agents.html",
+      "points": 3,
+      "comments": 3,
+      "created": "2026-12-15"
+    }
+  ]
+}
