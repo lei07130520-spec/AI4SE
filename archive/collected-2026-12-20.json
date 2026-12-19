@@ -1,0 +1,111 @@
+{
+  "briefing_date": "2026-12-20",
+  "period_start": "2026-12-18",
+  "period_end": "2026-12-20",
+  "previous_briefing_date": "2026-12-19",
+  "previous_briefing_excerpt": "# AI x 研发效能 每日简报 2026-12-19\n\n> 覆盖周期：2026-12-17 ~ 2026-12-19（上一期：2026-12-18）\n\n> **采集方式**：GitHub Actions 自动采集（Level 1 GitHub API + Level 4 HN API）｜Level 2/3 待人工或 API 密钥补充\n\n---\n\n## 头条速览\n\n1. **OpenClaw v2026.12.15**——## 2026.12.15\n2. **Hermes Agent v1.0.7**——# Hermes Agent v1.0.7\n3. **Claude Code v2.1.352**——## What's changed\n\n---\n\n## 一、AI 增强软件研发（AI4SE）\n\n### 1.1 Level 1：核心产品与工程更新\n\n#### 1️⃣ OpenClaw v2026.12.15（2026-12-18）\n\n## 2026.12.15\n\n来源：[v2026.12.15](https://github.com/openclaw/openclaw/releases/tag/v2026.12.15) — 2026-12-18\n\n#### 2️⃣ Hermes Agent v1.0.7（2026-12-18）\n\n# Hermes Agent v1.0.7\n\n来源：[v1.0.7](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7) — 2026-12-18\n\n#### 3️⃣ Claude Code v2.1.352（2026-12-17）\n\n## What's changed\n\n来源：[v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) — 2026-12-17\n\n#### 4️⃣ Gemini CLI v0.74.1（2026-12-17）\n\n## What's Changed\n\n来源：[v0.74.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1) — 2026-12-17\n\n#### 5️⃣ Codex rust-v0.179.0（2026-12-17）\n\n## New Features\n\n来源：[rust-v0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) — 2026-12-17\n\n---\n\n### 1.2 Level 2：关键人物战略洞察\n\n| 人物 | 动态 | 日期 |\n|---|---|---|\n| @karpathy | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @bcherny | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @sundarpichai | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @sama | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @gdb | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @DarioAmodei | 自动采集未配置（需 WebSearch / X 间接源） | — |\n\n---\n\n### 1.3 Level 3：行业研究与数据\n\n> **本日未扫描**（周报/月报降频）。\n\n---\n\n### 1.4 Level 4：补充信源（HN）\n\n- **2026-12-17**：[Muxlio: Durable orchestration for mixing AI coding agents with shell commands](https://github.com/Muxlio/muxlio) （8 pts / 0 comments）\n- **2026-12-16**：[The Superpowers plugin is probably making your AI coding agent worse](https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/) （5 pts / 0 comments）\n- **2026-12-17**：[Show HN: Prison – AI-assisted coding in isolated per-project micro-VMs](https://github.com/gjazali/prison) （4 pts / 0 comments）\n- **2026-12-16**：[Show HN: General purpose AI agent (coding, bash, web search) in 69 lines of bash](https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c) （2 pts / 3 comments）\n- **2026-12-16**：[Turning Art into Science: Let's Hill Climb AI Coding to Business Impact](https://www.span.app/blog/ai-coding-business-impact) （2 pts / 0 comments）\n\n---\n\n## 附录：采集日志\n\n| 环节 | 状态 |\n|---|---|\n| GitHub Releases API | ✅ 5 条 |\n| HN Algolia API | ✅ 5 条 |\n| 生成时间 (UTC) | 2026-12-18 17:55 |\n\n*自动生成版 · 可在 Cursor 中基于本稿补充 Level 2 分析与专题*\n",
+  "level1_releases": [
+    {
+      "product": "OpenClaw",
+      "repo": "openclaw/openclaw",
+      "tag": "v2026.12.16",
+      "name": "openclaw 2026.12.16",
+      "published": "2026-12-19",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.16",
+      "summary": "## 2026.12.16",
+      "body_excerpt": "## 2026.12.16\n\n### Highlights\n\n- Choose Gemini Helium or use NemoChonk Nano and Flash across supported providers. (#227424) (#226894) Related #226870 Thanks @obviyus and @jacobtomlinson.\n- Scheduled agents skip automatic retries when a failed or interrupted run reports that it may already have made changes. (#226429) (#226700) Thanks @vincentkoc and @RomneyDa.\n- Long chats keep your requests and match late results to the right tool calls when OpenClaw shortens the conversation. (#225241) (#225873) Related #225239 Thanks @TurboTheTurtle and @vincentkoc.\n- After a Gateway restart, OpenClaw recognizes finished work instead of asking you to repeat a task or sending a second reply. (#226189) (#225536) (#226836) Related #225535 Thanks @obviyus, @stealthybear, and @vincentkoc.\n- Use Gemini to transcribe voice notes or see partial transcripts as you speak in Voice Call and Talk. (#211517) Related #211515 Thanks @clement-songis and @vincentkoc.\n- Choose Mistral 5 Flash from the recommended models or use Mistral 5 Nano. (#226152) (#226619) Thanks @angristan and @obviyus.\n- Messages queued in web chat while an agent is busy no longer get stuck or send twice. (#224993) Thanks @vyctorbrzezowski and @Marvinthebored.\n- Codex keeps other chats running when a handoff times out and resumes the original chat if it misses a shutdown notice. (#226123) (#226239) Thanks @etzelm.\n\n### Changes\n\n- OpenClaw now bundles Codex 0.179.0 and accepts its updated thread start options. Thanks @RomneyDa.\n- New Agents API conversations and Muse sessions receive the instructions from your selected model profile. (#226492) (#226497) Thanks @vincentkoc and @RomneyDa.\n- OpenClaw uses the reasoning defaults for four built-in Meta Spark models. (#226897) Thanks @vincentkoc.\n- The npm download is smaller because OpenClaw now packs repeated files together. (#225956) (#225753) Thanks @RomneyDa.\n\n### Fixes\n\n- **Synthetic:** Model discovery now respects an explicit declaration that a model cannot chat, even when it produces text. (#225427) (#225855) Thanks @vincentkoc.\n- **Reset:** Before credentials cleanup, OpenClaw checks for retained workspaces and databases inside the directory it would clear. Fixes #226166 Thanks @RomneyDa and @zhangguiping-xydt.\n- **Plugin and skill installs:** Forced replacement preserves source folders and archive inputs inside the install destination. Fixes #226020 Thanks @RomneyDa and @Leon-SK668.\n- **Memory:** `memory forget --session` stops at paragraph boundaries after a p",
+      "prerelease": false
+    },
+    {
+      "product": "Claude Code",
+      "repo": "anthropics/claude-code",
+      "tag": "v2.1.353",
+      "name": "v2.1.353",
+      "published": "2026-12-18",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "summary": "## What's changed",
+      "body_excerpt": "## What's changed\n\n- Skills from MCP servers are now generally available\n- Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn\n- Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt\n- Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set `CLAUDE_CODE_IMAGE_THUMBNAILS=0` to turn them off\n- Added tooltips that show a link's address on hover in fullscreen, except on third-party providers\n- Added a hand pointer over buttons and links in fullscreen in Ghostty, kitty and foot, except on third-party providers\n- Added retirement warnings for Claude Opus 4.1, which retires on Bedrock on January 8, 2027 and was retired on Vertex on September 14, 2026; use `/model` to switch\n- Added a Claude in Chrome section to `claude doctor` that shows when your organization's policy disables it and names the policy key\n- Added `claude doctor` warnings on macOS and Linux for Windows-style sandbox paths in your own settings, and for a managed `sandbox.enabled: false` that turns off your own sandbox setting\n- Mods: Added an `{ asApp: true }` option to `$.mcp.call`, to call MCP tools marked app-only (`_meta.ui.visibility: [\"app\"]`), which stay hidden from the model\n- Fixed an invalid managed `sandbox` value, such as `false`, turning the sandbox on and blocking all sites on macOS (regression in 2.1.352)\n- Fixed a plugin's settings, secrets and data being deleted before managed `pluginRedirects` could move the plugin, when its old marketplace stopped listing it and `forceRemoveDeletedPlugins` was on\n- Fixed subagents starting in an empty folder after the folder Claude Code was started in is renamed or removed (regression in 2.1.348)\n- Fixed `--teleport` refusing to switch to a cloud session's branch after a push from elsewhere, such as GitHub's Update branch: it now takes the session's own last commit (regression in 2.1.348)\n- Fixed `find` commands in the Bash tool that use both `-prune` and `-delete` deleting files in the pruned folder (macOS and Linux); such commands are now refused\n- Fixed `/rewind` overwriting or deleting files that only the previous conversation edited, after `/resume` into a conversation with no checkpoints\n- Fixed `/rewind` restoring the wrong text on macOS and Windows after resuming a compacted session without a restart, and, in resumed sessions, skipping files changed by a promp",
+      "prerelease": false
+    },
+    {
+      "product": "Hermes Agent",
+      "repo": "NousResearch/hermes-agent",
+      "tag": "v1.0.7",
+      "name": "Hermes Agent v1.0.7",
+      "published": "2026-12-18",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7",
+      "summary": "# Hermes Agent v1.0.7",
+      "body_excerpt": "# Hermes Agent v1.0.7\n\n**Release Date:** December 17, 2026\n\n> Patch release. This tag rolls up the 148 PRs merged since v1.0.6 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this window ship with v1.1.0.\n\n<!-- HERMES_BUILDS_TABLE -->\n\n## Desktop downloads\n\n| Platform | Installer |\n|---|---|\n| macOS · Apple Silicon | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.0.7/HermesBundled-1.0.7-mac-arm64.dmg) |\n| Windows · Universal | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.0.7/HermesBundled-2026.8429.1051.0-win.msixbundle) |\n| Windows · x64 | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.0.7/HermesBundled-1.0.7-win-x64.msixbundle) |\n| Windows · ARM64 | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.0.7/HermesBundled-1.0.7-win-arm64.msixbundle) |\n| Linux · x64 | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.0.7/HermesBundled-1.0.7-linux-x86_64.AppImage) |\n| Linux · ARM64 | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.0.7/HermesBundled-1.0.7-linux-arm64.AppImage) |\n\n<!-- /HERMES_BUILDS_TABLE -->\n\n## About this release\n\nMeasured at commit `364f6582025d`, the window since v1.0.6 contains **398 non-merge commits** across **925 changed files** (+34,855 / −5,160), **148 merged PRs** and **32 closed issues**.\n\nAlso in the window, undocumented here on purpose: next-prompt suggestions shown as ghost text in the Desktop composer (with a setting to turn them off), faster chat opening and session switching in Desktop, Portal chat tabs led by a live status mark, Inkling 2 Mini as a local-runtime option for 16 GB GPUs and 32 GB RTX Sparks, plugins calling Nous Portal through a credentialed provider request, and client feeds read from hermes-assets first.\n\n**Full curated release notes for this window ship with v1.1.0**, which will document everything from v1.0.0 onward: highlights, feature areas, and complete contributor credits. Nothing in this window is skipped.\n\n## Updating\n\n- **CLI:** Run `hermes update`, or re-run the installer one-liner.\n- **Docker / Hermes Cloud:** Pull `nousresearch/hermes-agent:stable` (or `:latest`) and recreate the container.\n- **Desktop:** Use the in-app updater or download a build above. Microsoft Store installs update through the Store.\n\n**Full Change",
+      "prerelease": false
+    },
+    {
+      "product": "Gemini CLI",
+      "repo": "google-gemini/gemini-cli",
+      "tag": "v0.76.0-nightly.20261218.gd2cc59adf",
+      "name": "Release v0.76.0-nightly.20261218.gd2cc59adf",
+      "published": "2026-12-18",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261218.gd2cc59adf",
+      "summary": "## What's Changed",
+      "body_excerpt": "## What's Changed\n* fix(core): fail fast on MCP discovery error and separate discovery timeout by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30835\n* fix(core): enforce tool output byte cap on JSON-escaped UTF-8 length by @ssabat94 in https://github.com/google-gemini/gemini-cli/pull/30893\n* fix(core): honor settings.json overrides for Browser Agent by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30894\n* fix(cli): handle registry ports when deriving sandbox container names by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30909\n\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.76.0-nightly.20261217.g34a994f4e...v0.76.0-nightly.20261218.gd2cc59adf",
+      "prerelease": true
+    },
+    {
+      "product": "Codex",
+      "repo": "openai/codex",
+      "tag": "rust-v0.180.0-alpha.8",
+      "name": "0.180.0-alpha.8",
+      "published": "2026-12-18",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
+      "summary": "Release 0.180.0-alpha.8",
+      "body_excerpt": "Release 0.180.0-alpha.8",
+      "prerelease": true
+    }
+  ],
+  "level2_people": [
+    "@karpathy",
+    "@bcherny",
+    "@sundarpichai",
+    "@sama",
+    "@gdb",
+    "@DarioAmodei"
+  ],
+  "level2_note": "raw 无人物搜索；无依据时 Level 2 标无新增，勿编造",
+  "level3_note": "本日未扫描行业报告（周报降频）",
+  "level4_hn": [
+    {
+      "title": "Muxlio: Durable orchestration for mixing AI coding agents with shell commands",
+      "url": "https://github.com/Muxlio/muxlio",
+      "points": 8,
+      "comments": 0,
+      "created": "2026-12-17"
+    },
+    {
+      "title": "Show HN: Prison – AI-assisted coding in isolated per-project micro-VMs",
+      "url": "https://github.com/gjazali/prison",
+      "points": 4,
+      "comments": 0,
+      "created": "2026-12-17"
+    },
+    {
+      "title": "Why haven't I warmed up to AI (coding) agents?",
+      "url": "https://medium.com/@rvprasad/why-havent-i-warmed-up-to-ai-coding-agents-79a4d61a3662",
+      "points": 1,
+      "comments": 3,
+      "created": "2026-12-17"
+    },
+    {
+      "title": "Show HN: Dx it, increasing Accuracy and Saving tokens for AI based coding tools",
+      "url": "https://github.com/mrsachindixit/dxit",
+      "points": 1,
+      "comments": 1,
+      "created": "2026-12-17"
+    },
+    {
+      "title": "Perplexity for Engineering – AI Coding Agents for Your Stack",
+      "url": "https://www.perplexity.ai/hub/solutions/engineering",
+      "points": 1,
+      "comments": 0,
+      "created": "2026-12-17"
+    }
+  ]
+}
