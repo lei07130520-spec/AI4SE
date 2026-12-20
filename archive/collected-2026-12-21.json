@@ -1,0 +1,78 @@
+{
+  "briefing_date": "2026-12-21",
+  "period_start": "2026-12-19",
+  "period_end": "2026-12-21",
+  "previous_briefing_date": "2026-12-20",
+  "previous_briefing_excerpt": "# AI x 研发效能 每日简报 2026-12-20\n\n> 覆盖周期：2026-12-18 ~ 2026-12-20（上一期：2026-12-19）\n\n> **采集方式**：GitHub Actions 自动采集（Level 1 GitHub API + Level 4 HN API）｜Level 2/3 待人工或 API 密钥补充\n\n---\n\n## 头条速览\n\n1. **OpenClaw v2026.12.16**——## 2026.12.16\n2. **Claude Code v2.1.353**——## What's changed\n3. **Hermes Agent v1.0.7**——# Hermes Agent v1.0.7\n\n---\n\n## 一、AI 增强软件研发（AI4SE）\n\n### 1.1 Level 1：核心产品与工程更新\n\n#### 1️⃣ OpenClaw v2026.12.16（2026-12-19）\n\n## 2026.12.16\n\n来源：[v2026.12.16](https://github.com/openclaw/openclaw/releases/tag/v2026.12.16) — 2026-12-19\n\n#### 2️⃣ Claude Code v2.1.353（2026-12-18）\n\n## What's changed\n\n来源：[v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353) — 2026-12-18\n\n#### 3️⃣ Hermes Agent v1.0.7（2026-12-18）\n\n# Hermes Agent v1.0.7\n\n来源：[v1.0.7](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7) — 2026-12-18\n\n#### 4️⃣ Gemini CLI v0.76.0-nightly.20261218.gd2cc59adf（2026-12-18）\n\n## What's Changed\n\n来源：[v0.76.0-nightly.20261218.gd2cc59adf](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261218.gd2cc59adf) — 2026-12-18\n\n#### 5️⃣ Codex rust-v0.180.0-alpha.8（2026-12-18）\n\nRelease 0.180.0-alpha.8\n\n来源：[rust-v0.180.0-alpha.8](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8) — 2026-12-18\n\n---\n\n### 1.2 Level 2：关键人物战略洞察\n\n| 人物 | 动态 | 日期 |\n|---|---|---|\n| @karpathy | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @bcherny | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @sundarpichai | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @sama | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @gdb | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @DarioAmodei | 自动采集未配置（需 WebSearch / X 间接源） | — |\n\n---\n\n### 1.3 Level 3：行业研究与数据\n\n> **本日未扫描**（周报/月报降频）。\n\n---\n\n### 1.4 Level 4：补充信源（HN）\n\n- **2026-12-17**：[Muxlio: Durable orchestration for mixing AI coding agents with shell commands](https://github.com/Muxlio/muxlio) （8 pts / 0 comments）\n- **2026-12-17**：[Show HN: Prison – AI-assisted coding in isolated per-project micro-VMs](https://github.com/gjazali/prison) （4 pts / 0 comments）\n- **2026-12-17**：[Why haven't I warmed up to AI (coding) agents?](https://medium.com/@rvprasad/why-havent-i-warmed-up-to-ai-coding-agents-79a4d61a3662) （1 pts / 3 comments）\n- **2026-12-17**：[Show HN: Dx it, increasing Accuracy and Saving tokens for AI based coding tools](https://github.com/mrsachindixit/dxit) （1 pts / 1 comments）\n- **2026-12-17**：[Perplexity for Engineering – AI Coding Agents for Your Stack](https://www.perplexity.ai/hub/solutions/engineering) （1 pts / 0 comments）\n\n---\n\n## 附录：采集日志\n\n| 环节 | 状态 |\n|---|---|\n| GitHub Releases API | ✅ 5 条 |\n| HN Algolia API | ✅ 5 条 |\n| 生成时间 (UTC) | 2026-12-19 17:23 |\n\n*自动生成版 · 可在 Cursor 中基于本稿补充 Level 2 分析与专题*\n",
+  "level1_releases": [
+    {
+      "product": "Hermes Agent",
+      "repo": "NousResearch/hermes-agent",
+      "tag": "v1.0.8",
+      "name": "Hermes Agent v1.0.8",
+      "published": "2026-12-20",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
+      "summary": "# Hermes Agent v1.0.8",
+      "body_excerpt": "# Hermes Agent v1.0.8\n\n**Release Date:** December 19, 2026\n\n> This patch rolls up 416 PRs merged since v1.0.7 for the CLI, desktop apps, Microsoft Store, Docker and Hermes Cloud. Full curated notes follow in v1.1.0.\n\n<!-- HERMES_BUILDS_TABLE -->\n\n## Desktop downloads\n\n| Platform | Installer |\n|---|---|\n| macOS · Apple Silicon | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.0.8/HermesBundled-1.0.8-mac-arm64.dmg) |\n| Windows · Universal | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.0.8/HermesBundled-2026.8478.2506.0-win.msixbundle) |\n| Windows · x64 | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.0.8/HermesBundled-1.0.8-win-x64.msixbundle) |\n| Windows · ARM64 | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.0.8/HermesBundled-1.0.8-win-arm64.msixbundle) |\n| Linux · x64 | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.0.8/HermesBundled-1.0.8-linux-x86_64.AppImage) |\n| Linux · ARM64 | [Download](https://hermes-assets.nousresearch.com/releases/tag/rc.1-v1.0.8/HermesBundled-1.0.8-linux-arm64.AppImage) |\n\n<!-- /HERMES_BUILDS_TABLE -->\n\n## About this release\n\nMeasured at commit `a6a705983d77`, the window since v1.0.7 contains **2,058 non-merge commits** across **2,159 changed files** (+121,288 / −20,507), **416 merged PRs** and **154 closed issues**.\n\nYou can share projects across agents, preview custom accent colors during setup, tint Desktop backgrounds with your accent, and copy agents to a Cloud machine alongside the agents already there. Scheduled jobs can opt into staggered start times, webhooks can queue distinct events for a single run, and shell hooks can wake idle sessions. This patch also speeds up CLI streaming, session search and resuming compressed chats.\n\n**Full curated release notes for this window ship with v1.1.0**, covering everything since v1.0.0, including highlights and contributor credits.\n\n## Updating\n\n- **CLI:** Run `hermes update` or re-run the installer.\n- **Docker / Hermes Cloud:** Pull `nousresearch/hermes-agent:stable` (or `:latest`) and recreate the container.\n- **Desktop:** Use the in-app updater or download a build above. Microsoft Store installs update through the Store.\n\n**Full Changelog:** [v1.0.7...v1.0.8](https://github.com/NousResearch/hermes-agent/compare/v1.0.7...v1.0.8)\n\n> [!NOTE]\n> Published with auto-waived test: `Full CI pipeline / Desktop core E2E / Desktop core E2E (Linux, 1/10)` (failed in [the ",
+      "prerelease": false
+    },
+    {
+      "product": "OpenClaw",
+      "repo": "openclaw/openclaw",
+      "tag": "v2026.12.16",
+      "name": "openclaw 2026.12.16",
+      "published": "2026-12-19",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.16",
+      "summary": "<!-- openclaw-release-publication:docs-v1 -->",
+      "body_excerpt": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.16\n\n288 commits · 239 pull requests · 66 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain the same content, presented in two formats:\n\n- [Release notes](https://docs.openclaw.ai/releases/2026.12.16) — formatted for people.\n- [Changelog](https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.16.md) — plain Markdown for AI agents and tools.\n\n### Thanks\n\n[@alexph-dev](https://github.com/alexph-dev) [@Alix-007](https://github.com/Alix-007) [@angristan](https://github.com/angristan) [@anmol0b](https://github.com/anmol0b) [@Anurag-5ingh](https://github.com/Anurag-5ingh) [@art22s](https://github.com/art22s) [@AS76](https://github.com/AS76) [@brandon-julio-t](https://github.com/brandon-julio-t) [@brandonulrich](https://github.com/brandonulrich) [@buddyh](https://github.com/buddyh) [@cellect-bot](https://github.com/cellect-bot) [@chelsealong](https://github.com/chelsealong) [@clawSean](https://github.com/clawSean) [@clement-songis](https://github.com/clement-songis) [@daniel-lxs](https://github.com/daniel-lxs) [@dgilperez](https://github.com/dgilperez) [@dnchehov3](https://github.com/dnchehov3) [@drobison00](https://github.com/drobison00) [@eleqtrizit](https://github.com/eleqtrizit) [@erywim](https://github.com/erywim) [@etzelm](https://github.com/etzelm) [@fenglanhua](https://github.com/fenglanhua) [@garethx](https://github.com/garethx) [@gisk0](https://github.com/gisk0) [@Glob111](https://github.com/Glob111) [@hannesrudolph](https://github.com/hannesrudolph) [@Haoming9527](https://github.com/Haoming9527) [@hoaitt83-beep](https://github.com/hoaitt83-beep) [@jacobtomlinson](https://github.com/jacobtomlinson) [@jalehman](https://github.com/jalehman) [@JoernHoppe](https://github.com/JoernHoppe) [@JoPaMu](https://github.com/JoPaMu) [@joshavant](https://github.com/joshavant) [@kalharri](https://github.com/kalharri) [@kitiyeung](https://github.com/kitiyeung) [@Leon-SK668](https://github.com/Leon-SK668) [@LiuwqGit](https://github.com/LiuwqGit) [@Marvinthebored](https://github.com/Marvinthebored) [@masatohoshino](https://github.com/masatohoshino) [@mcdax](https://github.com/mcdax) [@mmaps](https://github.com/mmaps) [@nickfast2025](https://github.com/nickfast2025) [@obviyus](https://github.com/obviyus) [@olyashok](https://github.com/olyashok) [@pengying](https://github.com/pengying) [@qingminglong](https://github.com/qingminglong) [@RomneyDa](h",
+      "prerelease": false
+    }
+  ],
+  "level2_people": [
+    "@karpathy",
+    "@bcherny",
+    "@sundarpichai",
+    "@sama",
+    "@gdb",
+    "@DarioAmodei"
+  ],
+  "level2_note": "raw 无人物搜索；无依据时 Level 2 标无新增，勿编造",
+  "level3_note": "本日未扫描行业报告（周报降频）",
+  "level4_hn": [
+    {
+      "title": "Show HN: Guise – A profile switcher for Claude Code, Codex, and other CLI tools",
+      "url": "https://guise.nightmode.dev/",
+      "points": 1,
+      "comments": 0,
+      "created": "2026-12-19"
+    },
+    {
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "points": 110,
+      "comments": 31,
+      "created": "2026-12-19"
+    },
+    {
+      "title": "Karen AI – A plugin marketplace for entitled coding agents",
+      "url": "https://github.com/dreamiurg/karen-ai",
+      "points": 1,
+      "comments": 0,
+      "created": "2026-12-19"
+    },
+    {
+      "title": "Show HN: Cateno – A minimal chain-reaction puzzle inspired by 2048 and Threes",
+      "url": "https://playcateno.com/",
+      "points": 2,
+      "comments": 2,
+      "created": "2026-12-18"
+    },
+    {
+      "title": "Ask HN: What's the best $20/month AI plan out there?",
+      "url": "https://news.ycombinator.com/item?id=50957706",
+      "points": 9,
+      "comments": 11,
+      "created": "2026-12-18"
+    }
+  ]
+}
