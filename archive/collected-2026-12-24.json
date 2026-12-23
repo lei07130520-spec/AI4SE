@@ -1,0 +1,100 @@
+{
+  "briefing_date": "2026-12-24",
+  "period_start": "2026-12-22",
+  "period_end": "2026-12-24",
+  "previous_briefing_date": "2026-12-23",
+  "previous_briefing_excerpt": "# AI x 研发效能 每日简报 2026-12-23\n\n> 覆盖周期：2026-12-21 ~ 2026-12-23（上一期：2026-12-22）\n\n> **采集方式**：GitHub Actions 自动采集（Level 1 GitHub API + Level 4 HN API）｜Level 2/3 待人工或 API 密钥补充\n\n---\n\n## 头条速览\n\n1. **OpenClaw v2026.12.18**——## 2026.12.18\n2. **Claude Code v2.1.356**——## What's changed\n3. **Codex rust-v0.180.0-alpha.29**——Release 0.180.0-alpha.29\n\n---\n\n## 一、AI 增强软件研发（AI4SE）\n\n### 1.1 Level 1：核心产品与工程更新\n\n#### 1️⃣ OpenClaw v2026.12.18（2026-12-22）\n\n## 2026.12.18\n\n来源：[v2026.12.18](https://github.com/openclaw/openclaw/releases/tag/v2026.12.18) — 2026-12-22\n\n#### 2️⃣ Claude Code v2.1.356（2026-12-22）\n\n## What's changed\n\n来源：[v2.1.356](https://github.com/anthropics/claude-code/releases/tag/v2.1.356) — 2026-12-22\n\n#### 3️⃣ Codex rust-v0.180.0-alpha.29（2026-12-22）\n\nRelease 0.180.0-alpha.29\n\n来源：[rust-v0.180.0-alpha.29](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.29) — 2026-12-22\n\n#### 4️⃣ Hermes Agent canary.20261222T064612Z-v1.0.8（2026-12-22）\n\n# Hermes Agent v1.0.8+canary.20261222T064612Z (canary.20261222T064612Z-v1.0.8)\n\n来源：[canary.20261222T064612Z-v1.0.8](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261222T064612Z-v1.0.8) — 2026-12-22\n\n---\n\n### 1.2 Level 2：关键人物战略洞察\n\n| 人物 | 动态 | 日期 |\n|---|---|---|\n| @karpathy | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @bcherny | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @sundarpichai | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @sama | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @gdb | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @DarioAmodei | 自动采集未配置（需 WebSearch / X 间接源） | — |\n\n---\n\n### 1.3 Level 3：行业研究与数据\n\n> **本日未扫描**（周报/月报降频）。\n\n---\n\n### 1.4 Level 4：补充信源（HN）\n\n- **2026-12-22**：[Show HN: I built an RPG where AI coding agents fight each other over MCP](https://ai-arena.dev) （5 pts / 2 comments）\n- **2026-12-22**：[AgentPad – A Free AI Coding Studio Designed for Your Mac](https://loopware.com/agentpad/) （3 pts / 0 comments）\n- **2026-12-21**：[Show HN: Open-source guardrails for AI coding agents](https://github.com/sigmashakeinc/sigmashake) （3 pts / 0 comments）\n- **2026-12-22**：[I audited 36 apps from 6 AI coding tools; 1 passed after security checks](https://davidgu.dev/prodbench/) （2 pts / 0 comments）\n- **2026-12-22**：[Cline: Open-source AI coding agent for VS Code](https://github.com/cline/cline) （2 pts / 0 comments）\n\n---\n\n## 附录：采集日志\n\n| 环节 | 状态 |\n|---|---|\n| GitHub Releases API | ✅ 4 条 |\n| HN Algolia API | ✅ 5 条 |\n| 生成时间 (UTC) | 2026-12-22 19:43 |\n\n*自动生成版 · 可在 Cursor 中基于本稿补充 Level 2 分析与专题*\n",
+  "level1_releases": [
+    {
+      "product": "Claude Code",
+      "repo": "anthropics/claude-code",
+      "tag": "v2.1.357",
+      "name": "v2.1.357",
+      "published": "2026-12-23",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+      "summary": "## What's changed",
+      "body_excerpt": "## What's changed\n\n- Bug fixes and reliability improvements",
+      "prerelease": false
+    },
+    {
+      "product": "Codex",
+      "repo": "openai/codex",
+      "tag": "rust-v0.180.0",
+      "name": "0.180.0",
+      "published": "2026-12-23",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+      "summary": "## New Features",
+      "body_excerpt": "## New Features\n\n- Set reasoning effort with `--effort` in `codex exec` and `codex review`. Local runs also support `--verbosity` and `--reasoning-summary`. (#68370, #68374, #68378)\n- Control service tier, approval reviewer, web search, and memory reads directly from local `codex exec` commands. (#68914, #68935, #68944, #68947)\n- Eligible `workspace-write` sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies. (#68884)\n- Codex can follow long-running MCP tasks to completion and display live progress in the TUI and `codex exec`. (#68372, #68972)\n- Start a new session, resume a thread by name or ID, or open settings while a turn is running. (#68939)\n- Open file links from either chat in split view, with local documents and media opening in their desktop apps and source locations staying in the sidebar. (#68566, #68986, #68987)\n\n## Bug Fixes\n\n- Fixed `/export` silently omitting messages when conversation history was only partially loaded. (#68976)\n- Reopening a disconnected Cloud thread now avoids resending confirmed messages and preserves interrupted input for review. (#68767)\n- Automatic context compaction now accounts for incoming prompt text before starting a turn, reducing context overflows. (#68618)\n- Fixed Enter and Backspace not working correctly in external editors on Windows. (#68642)\n- Corrected right-to-left rendering for Markdown tables and prose containing inline hex colors. (#68760, #68908)\n- Fixed Linux sandbox permission enforcement across symlinks and bind mounts, and prevented concurrent sandbox runs from removing mount points still in use. (#68890, #68907)\n\n## Documentation\n\n- Added configuration examples for applying shared OpenTelemetry resource attributes to logs, traces, and metrics. (#68881)\n- Documented how app-server clients receive progress updates for long-running MCP tasks. (#68972)\n\n## Chores\n\n- Reduced project configuration discovery overhead by reusing Git checkout lookups and checking configuration directories concurrently. (#68969, #68970)\n- Enabled rotating TUI diagnostic logs by default and included recent session logs in diagnostic reports. (#68619, #68620)\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.179.0...rust-v0.180.0\n\n- #68367 Extract JSON equivalence checking into `codex-utils-json-equality` @shaqayeq-openai\n- #68370 Add `--effort` to `codex exec` and `codex review` @bc-openai\n- #68372 Support MCP tool calls that return t",
+      "prerelease": false
+    },
+    {
+      "product": "OpenClaw",
+      "repo": "openclaw/openclaw",
+      "tag": "v2026.12.18",
+      "name": "openclaw 2026.12.18",
+      "published": "2026-12-22",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18",
+      "summary": "<!-- openclaw-release-publication:docs-v1 -->",
+      "body_excerpt": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.18\n\n3,088 commits · 2,221 pull requests · 210 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain the same content, presented in two formats:\n\n- [Release notes](https://docs.openclaw.ai/releases/2026.12.18) — formatted for people.\n- [Changelog](https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.18.md) — plain Markdown for AI agents and tools.\n\n[Complete contribution record](https://github.com/openclaw/openclaw/blob/v2026.12.18/CHANGELOG/records/2026.12.18.md)\n\n### Thanks\n\n[@1159741258](https://github.com/1159741258) [@16525678](https://github.com/16525678) [@A-Cepheus](https://github.com/A-Cepheus) [@abacha](https://github.com/abacha) [@abnan](https://github.com/abnan) [@aecom](https://github.com/aecom) [@afterlife88](https://github.com/afterlife88) [@ajmtrz](https://github.com/ajmtrz) [@ajperalta](https://github.com/ajperalta) [@Akhrameev](https://github.com/Akhrameev) [@alainasclaw](https://github.com/alainasclaw) [@AlexisBallo2](https://github.com/AlexisBallo2) [@alexph-dev](https://github.com/alexph-dev) [@Alix-007](https://github.com/Alix-007) [@AmelioMansour](https://github.com/AmelioMansour) [@Android-Login-Analysis](https://github.com/Android-Login-Analysis) [@angristan](https://github.com/angristan) [@anmol0b](https://github.com/anmol0b) [@aspalagin](https://github.com/aspalagin) [@bearishtrader](https://github.com/bearishtrader) [@bg4drl](https://github.com/bg4drl) [@Black-Jon](https://github.com/Black-Jon) [@bondskin](https://github.com/bondskin) [@BossMarcus87](https://github.com/BossMarcus87) [@brandon-julio-t](https://github.com/brandon-julio-t) [@brianmcguire](https://github.com/brianmcguire) [@brightbrothers](https://github.com/brightbrothers) [@brinksb](https://github.com/brinksb) [@brokemac79](https://github.com/brokemac79) [@BunsDev](https://github.com/BunsDev) [@ccclucky](https://github.com/ccclucky) [@ceckert](https://github.com/ceckert) [@chachi-max](https://github.com/chachi-max) [@chektien](https://github.com/chektien) [@cjx1417](https://github.com/cjx1417) [@clement-songis](https://github.com/clement-songis) [@d4mu-bot](https://github.com/d4mu-bot) [@daniel-lxs](https://github.com/daniel-lxs) [@dankarization](https://github.com/dankarization) [@davidcittadini](https://github.com/davidcittadini) [@DavidTeju](https://github.com/DavidTeju) [@dertbv](https://github.com/dertbv) [@desksk](https://github.com/",
+      "prerelease": false
+    },
+    {
+      "product": "Hermes Agent",
+      "repo": "NousResearch/hermes-agent",
+      "tag": "canary.20261222T064612Z-v1.0.8",
+      "name": "Hermes Agent canary canary.20261222T064612Z-v1.0.8",
+      "published": "2026-12-22",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261222T064612Z-v1.0.8",
+      "summary": "# Hermes Agent v1.0.8+canary.20261222T064612Z (canary.20261222T064612Z-v1.0.8)",
+      "body_excerpt": "# Hermes Agent v1.0.8+canary.20261222T064612Z (canary.20261222T064612Z-v1.0.8)\n\n**Release Date:** December 22, 2026\n\n<!-- HERMES_BUILDS_TABLE -->\n## Downloads\n\n### Hermes Desktop\n\n| OS | Architecture | Download |\n|---|---|---|\n| macOS | Apple Silicon (M-series) | [DMG](https://hermes-assets.nousresearch.com/releases/tag/canary.20261222T064612Z-v1.0.8/HermesBundled-1.0.8_canary.20261222T064612Z-mac-arm64.dmg) |\n| Windows | x86 (64-bit) | [MSIXBUNDLE (manual install and updates)](https://hermes-assets.nousresearch.com/releases/tag/canary.20261222T064612Z-v1.0.8/HermesBundled-1.0.8_canary.20261222T064612Z-win-x64.msixbundle) |\n| Windows | ARM (arm64 / aarch64) | [MSIXBUNDLE (manual install and updates)](https://hermes-assets.nousresearch.com/releases/tag/canary.20261222T064612Z-v1.0.8/HermesBundled-1.0.8_canary.20261222T064612Z-win-arm64.msixbundle) |\n\n### Native install/chat smoke\n\nDownload availability is independent of smoke status. Each result covers all native legs in that format group. Diagnostic Linux AppImage install/chat smokes run independently of the required table below; unsigned Store envelopes are not install-smoked. No-upload dry tags have no download handoff and are not smoke-qualified.\n\n| Packages | Smoke status |\n|---|---|\n| macOS DMG + ZIP (arm64) | Passed |\n| Windows MSIX (arm64) | Passed |\n| Windows MSIX (x64) | Passed |\n<!-- /HERMES_BUILDS_TABLE -->\n\n## ✨ Features\n\n- Models): add Claude Opus 5.6 and Claude Sonnet 5.6 ([`f586bcb2`](https://github.com/NousResearch/hermes-agent/commit/f586bcb245c065c38a43ff0b07d37b9b53a024ce)) — @unsupportedpastels\n- Auth): live OAuth provider health notifications and one-click refresh across CLI, TUI, and Desktop ([`7c55a190`](https://github.com/NousResearch/hermes-agent/commit/7c55a190cd568fde995cd565a874f9dfed16d48d)) — @kshitijk4poor\n- Give attachments short absolute paths in model requests ([`9245d67c`](https://github.com/NousResearch/hermes-agent/commit/9245d67c81addd8e5a9ef4a7a0c4d8787bcfccb1))\n- Start a search index rebuild over when the check finds new damage, and run the full check before resuming one ([`be6788c5`](https://github.com/NousResearch/hermes-agent/commit/be6788c519cfe2cd24e2cdc37e580d04dabfc498)) — @pefontana\n- Validate and send creative controls for the selected video operation ([`857f2293`](https://github.com/NousResearch/hermes-agent/commit/857f229360b5c42f38cc35e30d4105552fcf9ade))\n- Route video edits, extensions, motion transfer and character storyboards through the configured mod",
+      "prerelease": true
+    }
+  ],
+  "level2_people": [
+    "@karpathy",
+    "@bcherny",
+    "@sundarpichai",
+    "@sama",
+    "@gdb",
+    "@DarioAmodei"
+  ],
+  "level2_note": "raw 无人物搜索；无依据时 Level 2 标无新增，勿编造",
+  "level3_note": "本日未扫描行业报告（周报降频）",
+  "level4_hn": [
+    {
+      "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
+      "url": "https://ai-arena.dev",
+      "points": 5,
+      "comments": 2,
+      "created": "2026-12-22"
+    },
+    {
+      "title": "AI Coding",
+      "url": "https://neil.fraser.name/news/2026/12/22/",
+      "points": 3,
+      "comments": 1,
+      "created": "2026-12-23"
+    },
+    {
+      "title": "AgentPad – A Free AI Coding Studio Designed for Your Mac",
+      "url": "https://loopware.com/agentpad/",
+      "points": 3,
+      "comments": 0,
+      "created": "2026-12-22"
+    },
+    {
+      "title": "Show HN: Roomkey – Automatic Git worktree management for AI coding agents",
+      "url": "https://github.com/rehearsal-labs/roomkey",
+      "points": 3,
+      "comments": 0,
+      "created": "2026-12-21"
+    },
+    {
+      "title": "Show HN: Open-source guardrails for AI coding agents",
+      "url": "https://github.com/sigmashakeinc/sigmashake",
+      "points": 3,
+      "comments": 0,
+      "created": "2026-12-21"
+    }
+  ]
+}
