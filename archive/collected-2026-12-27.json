@@ -1,0 +1,89 @@
+{
+  "briefing_date": "2026-12-27",
+  "period_start": "2026-12-25",
+  "period_end": "2026-12-27",
+  "previous_briefing_date": "2026-12-26",
+  "previous_briefing_excerpt": "# AI x 研发效能 每日简报 2026-12-26\n\n> 覆盖周期：2026-12-24 ~ 2026-12-26（上一期：2026-12-25）\n\n> **采集方式**：GitHub Actions 自动采集（Level 1 GitHub API + Level 4 HN API）｜Level 2/3 待人工或 API 密钥补充\n\n---\n\n## 头条速览\n\n1. **Codex rust-v0.181.0-alpha.22**——Release 0.181.0-alpha.22\n2. **OpenClaw v2026.12.20**——<!-- openclaw-release-publication:docs-v1 -->\n3. **Claude Code v2.1.358**——## What's changed\n\n---\n\n## 一、AI 增强软件研发（AI4SE）\n\n### 1.1 Level 1：核心产品与工程更新\n\n#### 1️⃣ Codex rust-v0.181.0-alpha.22（2026-12-25）\n\nRelease 0.181.0-alpha.22\n\n来源：[rust-v0.181.0-alpha.22](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22) — 2026-12-25\n\n#### 2️⃣ OpenClaw v2026.12.20（2026-12-24）\n\n<!-- openclaw-release-publication:docs-v1 -->\n\n来源：[v2026.12.20](https://github.com/openclaw/openclaw/releases/tag/v2026.12.20) — 2026-12-24\n\n#### 3️⃣ Claude Code v2.1.358（2026-12-24）\n\n## What's changed\n\n来源：[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — 2026-12-24\n\n#### 4️⃣ Hermes Agent v1.1.1（2026-12-24）\n\n# Hermes Agent v1.1.1\n\n来源：[v1.1.1](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1) — 2026-12-24\n\n---\n\n### 1.2 Level 2：关键人物战略洞察\n\n| 人物 | 动态 | 日期 |\n|---|---|---|\n| @karpathy | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @bcherny | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @sundarpichai | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @sama | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @gdb | 自动采集未配置（需 WebSearch / X 间接源） | — |\n| @DarioAmodei | 自动采集未配置（需 WebSearch / X 间接源） | — |\n\n---\n\n### 1.3 Level 3：行业研究与数据\n\n> **本日未扫描**（周报/月报降频）。\n\n---\n\n### 1.4 Level 4：补充信源（HN）\n\n- **2026-12-24**：[Terence Tao warns about AI coding](https://digg.com/ai/xfwo2pye) （7 pts / 2 comments）\n- **2026-12-25**：[Cognition brings its AI coding agent Devin to iPhone and iPad](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/) （4 pts / 1 comments）\n- **2026-12-23**：[AI Coding](https://neil.fraser.name/news/2026/12/22/) （4 pts / 1 comments）\n- **2026-12-23**：[Do code graphs cut inference costs for AI coding agents?](https://www.doit.com/blog/code-graphs-cut-inference-costs) （2 pts / 0 comments）\n- **2026-12-25**：[A 2019 I2C Robotics Board, Revisited with AI Coding Agents](https://blog.herlein.com/post/rbot-robotics-board-with-ai-agents/) （1 pts / 0 comments）\n\n---\n\n## 附录：采集日志\n\n| 环节 | 状态 |\n|---|---|\n| GitHub Releases API | ✅ 4 条 |\n| HN Algolia API | ✅ 5 条 |\n| 生成时间 (UTC) | 2026-12-25 19:06 |\n\n*自动生成版 · 可在 Cursor 中基于本稿补充 Level 2 分析与专题*\n",
+  "level1_releases": [
+    {
+      "product": "Codex",
+      "repo": "openai/codex",
+      "tag": "rust-v0.181.0-alpha.23",
+      "name": "0.181.0-alpha.23",
+      "published": "2026-12-26",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23",
+      "summary": "Release 0.181.0-alpha.23",
+      "body_excerpt": "Release 0.181.0-alpha.23",
+      "prerelease": true
+    },
+    {
+      "product": "Hermes Agent",
+      "repo": "NousResearch/hermes-agent",
+      "tag": "canary.20261226T064437Z-v1.1.1",
+      "name": "Hermes Agent canary canary.20261226T064437Z-v1.1.1",
+      "published": "2026-12-26",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T064437Z-v1.1.1",
+      "summary": "# Hermes Agent v1.1.1+canary.20261226T064437Z (canary.20261226T064437Z-v1.1.1)",
+      "body_excerpt": "# Hermes Agent v1.1.1+canary.20261226T064437Z (canary.20261226T064437Z-v1.1.1)\n\n**Release Date:** December 26, 2026\n\n<!-- HERMES_BUILDS_TABLE -->\n## Downloads\n\n### Hermes Desktop\n\n| OS | Architecture | Download |\n|---|---|---|\n| macOS | Apple Silicon (M-series) | [DMG](https://hermes-assets.nousresearch.com/releases/tag/canary.20261226T064437Z-v1.1.1/HermesBundled-1.1.1_canary.20261226T064437Z-mac-arm64.dmg) |\n| Windows | x86 (64-bit) | [MSIXBUNDLE (manual install and updates)](https://hermes-assets.nousresearch.com/releases/tag/canary.20261226T064437Z-v1.1.1/HermesBundled-1.1.1_canary.20261226T064437Z-win-x64.msixbundle) |\n| Windows | ARM (arm64 / aarch64) | [MSIXBUNDLE (manual install and updates)](https://hermes-assets.nousresearch.com/releases/tag/canary.20261226T064437Z-v1.1.1/HermesBundled-1.1.1_canary.20261226T064437Z-win-arm64.msixbundle) |\n\n### Native install/chat smoke\n\nDownload availability is independent of smoke status. Each result covers all native legs in that format group. Diagnostic Linux AppImage install/chat smokes run independently of the required table below; unsigned Store envelopes are not install-smoked. No-upload dry tags have no download handoff and are not smoke-qualified.\n\n| Packages | Smoke status |\n|---|---|\n| macOS DMG + ZIP (arm64) | Passed |\n| Windows MSIX (arm64) | Passed |\n| Windows MSIX (x64) | Passed |\n<!-- /HERMES_BUILDS_TABLE -->\n\n## ✨ Features\n\n- AIPCS to the community Memory catalogue ([`1aee88cb`](https://github.com/NousResearch/hermes-agent/commit/1aee88cbd1b102af6f83f773b14c0e44db0b9081)) — @randallcmark\n- Session_search): list only the later prompts the first match misses ([`f539b361`](https://github.com/NousResearch/hermes-agent/commit/f539b361289e6b42b03408e13d0758040533496f))\n- Agent): GPT models fix what they are asked about instead of describing the fix ([`f81e41cb`](https://github.com/NousResearch/hermes-agent/commit/f81e41cbb57dfa8677490a1c8d9c19fb19e18055))\n- Correct watcher advice that silently skips new items after a reset ([`889de806`](https://github.com/NousResearch/hermes-agent/commit/889de806a09c8ed40dcb7551b71ab5126eaab708))\n- Cron): offer routines to the test's \"on\" half and count the answers ([`02200f9b`](https://github.com/NousResearch/hermes-agent/commit/02200f9bb20ddaea6a3d39c42f8c80e640cfb59b))\n- Cron): offer to repeat a finished task on a schedule ([`fed2373f`](https://github.com/NousResearch/hermes-agent/commit/fed2373f58554873839bfa53f8f725202c3568e4))\n- Shared-metrics): label which half ",
+      "prerelease": true
+    },
+    {
+      "product": "OpenClaw",
+      "repo": "openclaw/openclaw",
+      "tag": "v2026.12.21",
+      "name": "openclaw 2026.12.21",
+      "published": "2026-12-25",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21",
+      "summary": "<!-- openclaw-release-publication:docs-v1 -->",
+      "body_excerpt": "<!-- openclaw-release-publication:docs-v1 -->\n\n## OpenClaw v2026.12.21\n\n3,361 commits · 1,894 pull requests · 157 contributors\n\n### Changes included in this release\n\nThe release notes and changelog contain the same content, presented in two formats:\n\n- [Release notes](https://docs.openclaw.ai/releases/2026.12.21) — formatted for people.\n- [Changelog](https://raw.githubusercontent.com/openclaw/openclaw/main/CHANGELOG/2026.12.21.md) — plain Markdown for AI agents and tools.\n\n### Thanks\n\n[@1052326311](https://github.com/1052326311) [@609NFT](https://github.com/609NFT) [@a9ia](https://github.com/a9ia) [@abacha](https://github.com/abacha) [@adapepper](https://github.com/adapepper) [@AdsigneaOY](https://github.com/AdsigneaOY) [@alexeysophia](https://github.com/alexeysophia) [@alexph-dev](https://github.com/alexph-dev) [@Alix-007](https://github.com/Alix-007) [@alkor2000](https://github.com/alkor2000) [@angristan](https://github.com/angristan) [@anmol0b](https://github.com/anmol0b) [@art22s](https://github.com/art22s) [@arturict](https://github.com/arturict) [@azuretek](https://github.com/azuretek) [@Baumus](https://github.com/Baumus) [@beckmoyon](https://github.com/beckmoyon) [@bg4drl](https://github.com/bg4drl) [@Borewit](https://github.com/Borewit) [@bounce12340](https://github.com/bounce12340) [@brandon-julio-t](https://github.com/brandon-julio-t) [@brightbrothers](https://github.com/brightbrothers) [@Caphk852](https://github.com/Caphk852) [@christian-lallo](https://github.com/christian-lallo) [@clawria](https://github.com/clawria) [@damianFelixPago](https://github.com/damianFelixPago) [@damzaru](https://github.com/damzaru) [@daniel-lxs](https://github.com/daniel-lxs) [@dankarization](https://github.com/dankarization) [@DaryleMinor](https://github.com/DaryleMinor) [@DonnieFi](https://github.com/DonnieFi) [@ductiletoaster](https://github.com/ductiletoaster) [@eleqtrizit](https://github.com/eleqtrizit) [@EmilienM](https://github.com/EmilienM) [@EnesKartal](https://github.com/EnesKartal) [@ericcurtin](https://github.com/ericcurtin) [@erywim](https://github.com/erywim) [@etzelm](https://github.com/etzelm) [@exGeni](https://github.com/exGeni) [@Farzy](https://github.com/Farzy) [@fuller-stack-dev](https://github.com/fuller-stack-dev) [@g8nphvmmtj-ai](https://github.com/g8nphvmmtj-ai) [@GenorTG](https://github.com/GenorTG) [@ggettert](https://github.com/ggettert) [@Glob111](https://github.com/Glob111) [@greemat](https://github.com/greemat) [@guiji232](https://github",
+      "prerelease": false
+    }
+  ],
+  "level2_people": [
+    "@karpathy",
+    "@bcherny",
+    "@sundarpichai",
+    "@sama",
+    "@gdb",
+    "@DarioAmodei"
+  ],
+  "level2_note": "raw 无人物搜索；无依据时 Level 2 标无新增，勿编造",
+  "level3_note": "本日未扫描行业报告（周报降频）",
+  "level4_hn": [
+    {
+      "title": "Terence Tao warns about AI coding",
+      "url": "https://digg.com/ai/xfwo2pye",
+      "points": 7,
+      "comments": 2,
+      "created": "2026-12-24"
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "points": 4,
+      "comments": 1,
+      "created": "2026-12-25"
+    },
+    {
+      "title": "Benchmarking 6 GUI Frameworks for AI Coding Agents",
+      "url": "https://judi.systems/shirei/blog/gui-agent-benchmark-2026-12-26/",
+      "points": 3,
+      "comments": 0,
+      "created": "2026-12-26"
+    },
+    {
+      "title": "A 2019 I2C Robotics Board, Revisited with AI Coding Agents",
+      "url": "https://blog.herlein.com/post/rbot-robotics-board-with-ai-agents/",
+      "points": 1,
+      "comments": 0,
+      "created": "2026-12-25"
+    },
+    {
+      "title": "Show HN: Mobaide – Use coding agents on all your computers without SSH",
+      "url": "https://github.com/syrax90/mobaide",
+      "points": 6,
+      "comments": 0,
+      "created": "2026-12-25"
+    }
+  ]
+}
